@@ -21,7 +21,7 @@ const GALLERIES = {
       {
         type: 'site', // shows a scrollable browser window
         src: 'images/ugc-portfolio-full.webp',
-        url: 'Laura Kate Womack | UGC Creator',
+        url: 'laurakateugc.my.canva.site',
         alt: 'Full-page view of a Canva portfolio website for UGC creator Laura Kate Womack, with about, portfolio, brands, services, and contact sections',
         caption: 'Canva Portfolio Website for UGC Creator',
         description: 'A portfolio site for Laura Kate Womack, a UGC creator, built to show brands who she is, the content she makes, and who she has worked with, with a clear path to get in touch.',
