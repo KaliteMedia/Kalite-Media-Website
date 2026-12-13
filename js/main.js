@@ -18,7 +18,14 @@ const GALLERIES = {
   website: {
     title: 'Website Design',
     slides: [
-      { src: 'images/ugc-portfolio.webp', alt: 'Canva portfolio website for UGC creator Laura Kate Womack, with about, portfolio, brands, services, and contact sections', caption: 'Canva Portfolio Website for UGC Creator' },
+      {
+        type: 'site', // shows a scrollable browser window
+        src: 'images/ugc-portfolio-full.webp',
+        url: 'Laura Kate Womack | UGC Creator',
+        alt: 'Full-page view of a Canva portfolio website for UGC creator Laura Kate Womack, with about, portfolio, brands, services, and contact sections',
+        caption: 'Canva Portfolio Website for UGC Creator',
+        description: 'A portfolio site for Laura Kate Womack, a UGC creator, built to show brands who she is, the content she makes, and who she has worked with, with a clear path to get in touch.',
+      },
     ],
   },
   branding: {
@@ -80,6 +87,32 @@ document.addEventListener('DOMContentLoaded', () => {
   const modalTitle = document.getElementById('modalTitle');
   const modalImage = document.getElementById('modalImage');
   const modalCaption = document.getElementById('modalCaption');
+  const modalDesc = document.getElementById('modalDesc');
+  const modalSite = document.getElementById('modalSite');
+  const modalSiteImage = document.getElementById('modalSiteImage');
+  const modalSiteUrl = document.getElementById('modalSiteUrl');
+  const viewport = document.getElementById('modalSiteViewport');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let autoScroll = null;
+  const stopAutoScroll = () => { if (autoScroll) { cancelAnimationFrame(autoScroll); autoScroll = null; } };
+  ['wheel', 'touchstart', 'pointerdown', 'keydown'].forEach((evt) => viewport.addEventListener(evt, stopAutoScroll, { passive: true }));
+  // Gently scroll the website preview so visitors see there is more below
+  const startAutoScroll = () => {
+    stopAutoScroll();
+    viewport.scrollTop = 0;
+    if (reduceMotion) return;
+    let last = null;
+    let pos = 0;
+    const step = (t) => {
+      if (last === null) last = t;
+      pos += (t - last) * 0.06; // pixels per millisecond
+      last = t;
+      viewport.scrollTop = pos;
+      if (pos < viewport.scrollHeight - viewport.clientHeight) autoScroll = requestAnimationFrame(step);
+      else autoScroll = null;
+    };
+    setTimeout(() => { if (!modal.classList.contains('hidden')) autoScroll = requestAnimationFrame(step); }, 900);
+  };
   const modalNav = document.getElementById('modalNav');
   const modalDots = document.getElementById('modalDots');
   const closeButton = document.getElementById('closeModal');
@@ -89,10 +122,24 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const render = () => {
     const slide = gallery.slides[index];
-    modalImage.src = slide.src;
-    modalImage.alt = slide.alt;
+    const isSite = slide.type === 'site';
+    modalImage.classList.toggle('hidden', isSite);
+    modalSite.classList.toggle('hidden', !isSite);
+    stopAutoScroll();
+    if (isSite) {
+      modalImage.src = '';
+      modalSiteImage.src = slide.src;
+      modalSiteImage.alt = slide.alt;
+      modalSiteUrl.textContent = slide.url || '';
+      startAutoScroll();
+    } else {
+      modalImage.src = slide.src;
+      modalImage.alt = slide.alt;
+    }
     modalCaption.textContent = slide.caption || '';
     modalCaption.classList.toggle('hidden', !slide.caption);
+    modalDesc.textContent = slide.description || '';
+    modalDesc.classList.toggle('hidden', !slide.description);
     modalDots.querySelectorAll('button').forEach((d, i) => {
       d.classList.toggle('bg-ink', i === index);
       d.classList.toggle('bg-ink/30', i !== index);
@@ -130,6 +177,7 @@ document.addEventListener('DOMContentLoaded', () => {
     modal.classList.add('hidden');
     document.body.style.overflow = '';
     modalImage.src = '';
+    stopAutoScroll();
     if (lastFocus) lastFocus.focus();
   };
 
