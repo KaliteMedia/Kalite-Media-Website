@@ -14,5 +14,5 @@ Then commit the updated `css/styles.css`.
 
 ## Before going live
 
-- Replace `https://www.YOUR-DOMAIN.com` with your real domain in `index.html`, `robots.txt`, and `sitemap.xml`.
+- Site URL is https://kalitemedia.com (set in `index.html`, `robots.txt`, and `sitemap.xml`).
 - Connect a form service: see the CONTACT FORM SETUP note in `index.html`.
