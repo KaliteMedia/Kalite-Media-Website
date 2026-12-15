@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Batch Plan: Free Monthly Content Planner | Kalite Media</title>
+  <meta name="description" content="Pick your business type and how often you want to post. The Batch Plan builds a month of post ideas plus a batch day schedule so you can plan it all in one sitting. Free, no email needed.">
+  <link rel="canonical" href="https://kalitemedia.com/batch-plan/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The Batch Plan: A Month of Post Ideas in 30 Seconds">
+  <meta property="og:description" content="A free content planner for small businesses, vacation rentals, creators and non-profits. Get 4 weeks of post ideas and a batch day plan.">
+  <meta property="og:url" content="https://kalitemedia.com/batch-plan/">
+  <meta property="og:image" content="https://kalitemedia.com/images/logo.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/png" href="/images/orange-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Yeseva+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/tools.css">
+  <style>
+    .page{max-width:960px}
+    .step-title{font-family:var(--display);font-weight:400;font-size:24px;margin:0 0 14px;letter-spacing:0}
+    .step-title .n{display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--blue);border:2px solid var(--ink);align-items:center;justify-content:center;font-size:16px;margin-right:10px;vertical-align:2px}
+    .freq{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    @media(max-width:560px){.freq{grid-template-columns:1fr}}
+    .freq .choice{flex-direction:column;align-items:flex-start;gap:2px}
+    .freq .big{font-family:var(--display);font-size:24px;line-height:1.1;letter-spacing:0}
+    .builder-actions{text-align:center;margin-top:26px}
+    .plan-head{text-align:center;margin:56px 0 24px}
+    .plan-head h2{font-family:var(--display);font-weight:400;font-size:clamp(30px,5.5vw,44px);line-height:1.1;margin:8px 0 8px;letter-spacing:0}
+    .plan-head p{margin:0 auto;max-width:600px}
+    .legend{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:18px 0 0;padding:0;list-style:none}
+    .pill{display:inline-block;border:2px solid var(--ink);border-radius:999px;padding:3px 11px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;line-height:1.5}
+    .batch{background:var(--blue-tint)}
+    .batch ol{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+    .batch li{display:grid;grid-template-columns:86px 1fr;gap:14px;align-items:start;background:var(--cream);border:2px solid var(--ink);border-radius:16px;padding:14px 16px}
+    .batch .mins{font-family:var(--display);font-size:20px;letter-spacing:0;line-height:1.2}
+    .batch li strong{display:block}
+    @media(max-width:560px){.batch li{grid-template-columns:1fr;gap:4px}}
+    .batch .tip{margin:14px 0 0;font-size:15px;font-style:italic}
+    .weeks{display:grid;gap:22px;margin-top:28px}
+    .week h3{font-family:var(--display);font-weight:400;font-size:24px;margin:0 0 12px;letter-spacing:0}
+    .posts{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+    .post{background:var(--white);border:2px solid var(--ink);border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:10px}
+    .post .top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+    .post .day{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+    .post p{margin:0;line-height:1.5}
+    .post .fmt{font-size:13px;margin-top:auto;opacity:.9}
+    .tools-row{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:28px}
+    [hidden]{display:none!important}
+    @media print{
+      .post,.batch li{break-inside:avoid}
+      .page{padding-top:0}
+      .hero{padding-top:10px}
+      #builder,.offer,.cross{display:none!important}
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a href="/" aria-label="Kalite Media home"><img src="/images/orange-icon" alt="Kalite Media"></a>
+      <nav aria-label="Primary">
+        <a href="/" class="hide-sm">Home</a>
+        <a href="/vibe-check/">Vibe Check</a>
+        <a href="/batch-plan/" aria-current="page">Batch Plan</a>
+        <a href="/#contact" class="hide-sm">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="dot" style="width:180px;height:180px;background:var(--blue);left:-60px;top:30px"></span>
+      <span class="dot" style="width:140px;height:140px;background:var(--pink);right:-50px;top:120px"></span>
+      <p class="label">Free tool · Takes 30 seconds</p>
+      <h1 class="display">The Batch Plan</h1>
+      <p class="lead">Staring at a blank screen every morning? Yeah… no. Pick two things and we'll map out a whole month of post ideas, plus a batch day plan to knock them out in one sitting.</p>
+    </section>
+
+    <div class="page">
+      <div id="builder" class="card no-print">
+        <h2 class="step-title"><span class="n">1</span>What kind of business are you?</h2>
+        <div class="choices two" id="typeChoices" role="radiogroup" aria-label="Business type"></div>
+
+        <h2 class="step-title" style="margin-top:30px"><span class="n">2</span>How often do you want to post?</h2>
+        <div class="freq" id="freqChoices" role="radiogroup" aria-label="Posts per week"></div>
+
+        <div class="builder-actions">
+          <button class="btn orange" id="buildBtn" type="button" disabled>Build My Month →</button>
+          <p id="buildHint" style="font-size:14px;margin:14px 0 0">Pick both and we'll get to work.</p>
+        </div>
+      </div>
+
+      <div id="plan" hidden>
+        <div class="plan-head">
+          <p class="label" style="color:var(--orange-text);margin:0">Your month, sorted</p>
+          <h2 id="planTitle" tabindex="-1"></h2>
+          <p id="planSub"></p>
+          <ul class="legend" id="legend" aria-label="Content pillars"></ul>
+        </div>
+
+        <div class="card batch">
+          <h3 class="step-title" id="batchTitle">Your batch day</h3>
+          <ol id="batchSteps"></ol>
+          <p class="tip" id="batchTip"></p>
+        </div>
+
+        <div class="weeks" id="weeks"></div>
+
+        <div class="tools-row no-print">
+          <button class="btn" id="shuffleBtn" type="button">Shuffle the Ideas</button>
+          <button class="btn ghost" id="printBtn" type="button">Print or Save as PDF</button>
+          <button class="btn ghost" id="copyBtn" type="button">Copy as Text</button>
+        </div>
+        <p id="copyMsg" class="cross no-print" role="status" style="margin-top:10px"></p>
+        <p class="cross no-print" style="margin-top:6px"><button class="link-btn" id="editBtn" type="button">← Change my answers</button></p>
+
+        <div class="offer" id="offer" style="margin-top:48px"></div>
+      </div>
+
+      <p class="cross">Not sure what's holding your page back? <a href="/vibe-check/">Take the Vibe Check</a>, it takes 2 minutes.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <a href="/"><img src="/images/logo-icon" alt="Kalite Media icon"></a>
+    <div class="name">Kalite Media</div>
+    <p>Helping your business show up like it means it.</p>
+    <small>© 2026 Kalite Media. All rights reserved.</small>
+  </footer>
+
+  <script src="/assets/tools.js"></script>
+  <script>
+  (function () {
+    /* Pillar colors: four supporting pillars plus one promo pillar (orange), so about 1 in 5 posts sells. */
+    var COLORS = ["#95bddc", "#aecba9", "#ffc4d6", "#ffd7c9", "#fe793d"];
+
+    var TYPES = {
+      small: {
+        label: "Small business", emoji: "🛍️", hint: "Shops, services, local pros",
+        pillars: [
+          { name: "Behind the Scenes", formats: ["Photo", "Carousel"], prompts: [
+            "Show your space before you open, or the messy middle of a project.",
+            "Walk through how you make, prep or deliver your most popular thing.",
+            "Share a tool, supply or app you couldn't run the business without.",
+            "Post a \"day in the life\" photo set: morning, midday, wrap-up." ]},
+          { name: "Helpful Tips", formats: ["Carousel", "Graphic"], prompts: [
+            "Answer the question customers ask you the most.",
+            "Share 3 mistakes people make before they hire or buy from someone like you.",
+            "Bust a myth in your industry. What do people get wrong?",
+            "Give a quick how-to that's related to what you sell." ]},
+          { name: "Customer Love", formats: ["Graphic", "Photo"], prompts: [
+            "Turn a review into a graphic, and add a line about who it came from.",
+            "Share a before-and-after or a finished project you're proud of.",
+            "Thank a repeat customer (with permission) and tell their story.",
+            "Show a customer using or enjoying what you made for them." ]},
+          { name: "Meet the Humans", formats: ["Photo", "Text post"], prompts: [
+            "Introduce yourself: why you started, in 3 sentences.",
+            "Share a small win or a lesson from this month.",
+            "Post a fun \"this or that\" about your favorite things.",
+            "Shout out a team member, partner or local business you love." ]},
+          { name: "The Offer", formats: ["Graphic", "Carousel"], prompts: [
+            "Feature your best seller and exactly who it's perfect for.",
+            "Share a limited-time deal with a clear end date.",
+            "Explain how to book or buy, step by step. Make it easy.",
+            "Post a \"spots open this month\" reminder with one clear next step." ]}
+        ]
+      },
+      vr: {
+        label: "Vacation rental", emoji: "🏡", hint: "Hosts and property managers",
+        pillars: [
+          { name: "The Stay", formats: ["Photo", "Carousel"], prompts: [
+            "Show off your favorite room or feature, and why guests love it.",
+            "Post a \"wake up here\" photo: the view, the coffee, the morning light.",
+            "Highlight an amenity people don't expect (the hammock, the game shelf, the outdoor shower).",
+            "Share a carousel tour: arrive, unwind, sleep, wake up." ]},
+          { name: "Local Guide", formats: ["Carousel", "Graphic"], prompts: [
+            "Your top 3 places to eat within 10 minutes of the property.",
+            "The best free thing to do nearby.",
+            "A rainy-day plan for guests.",
+            "A hidden gem only locals know about." ]},
+          { name: "Guest Love", formats: ["Graphic", "Photo"], prompts: [
+            "Turn a 5-star review into a graphic.",
+            "Share a guest's photo (with permission) and the story of their trip.",
+            "Answer this: what do guests always say about this place?",
+            "Celebrate a returning guest or a special-occasion stay." ]},
+          { name: "Host Life", formats: ["Photo", "Text post"], prompts: [
+            "Show the turnover: fresh sheets, the welcome basket, the little touches.",
+            "Introduce yourself as the host and why you love the area.",
+            "Answer a guest FAQ: check-in, parking, pets, early arrivals.",
+            "Show off a recent upgrade or new addition to the property." ]},
+          { name: "Book Your Stay", formats: ["Graphic", "Carousel"], prompts: [
+            "Promote your open dates for the next month.",
+            "Share the perks of booking direct with you.",
+            "Post a seasonal getaway idea, with dates and a link.",
+            "Give people a heads-up about a holiday or event weekend coming up." ]}
+        ]
+      },
+      creator: {
+        label: "Content creator", emoji: "🎨", hint: "Creators, artists, UGC",
+        pillars: [
+          { name: "Teach Something", formats: ["Carousel", "Graphic"], prompts: [
+            "Share your #1 tip for your niche in a carousel.",
+            "Break down how you made a recent piece, step by step.",
+            "Post your go-to tools or setup.",
+            "Share 3 things you wish you knew when you started." ]},
+          { name: "Personal Story", formats: ["Photo", "Text post"], prompts: [
+            "Tell the story of how you got started.",
+            "Share a fail and what it taught you.",
+            "Post something you're working on right now. Unfinished is fine!",
+            "Share an unpopular opinion about your niche." ]},
+          { name: "Community", formats: ["Graphic", "Story"], prompts: [
+            "Ask your audience a \"this or that\" question.",
+            "Feature a follower's work, question or comment.",
+            "Run a quick poll in Stories, then post the results.",
+            "Shout out 3 creators you admire and why." ]},
+          { name: "Proof and Wins", formats: ["Carousel", "Photo"], prompts: [
+            "Share the results of a collab or brand partnership.",
+            "Post a milestone and thank the people who got you there.",
+            "Show a before-and-after of your work or skills.",
+            "Share a testimonial from a client or brand." ]},
+          { name: "Promo", formats: ["Graphic", "Carousel"], prompts: [
+            "Promote your product, service, freebie or link.",
+            "Say you're open for brand deals or commissions, and how to reach you.",
+            "Give a behind-the-scenes look at your paid offer.",
+            "Post a limited-time offer or a launch countdown." ]}
+        ]
+      },
+      nonprofit: {
+        label: "Non-profit", emoji: "💛", hint: "Charities, rescues, community groups",
+        pillars: [
+          { name: "Impact", formats: ["Graphic", "Carousel"], prompts: [
+            "Share one number that shows what you did this month.",
+            "Post a before-and-after of a project, space or rescue.",
+            "Explain where a donation actually goes, in plain words.",
+            "Celebrate a milestone, big or small." ]},
+          { name: "Stories", formats: ["Photo", "Carousel"], prompts: [
+            "Tell the story of one person, family or animal you've helped (with permission).",
+            "Share a quote from someone your work has touched.",
+            "Post your \"why we started\" story.",
+            "Share a day in the life of your work." ]},
+          { name: "Volunteers and Community", formats: ["Photo", "Graphic"], prompts: [
+            "Spotlight a volunteer and why they keep showing up.",
+            "Thank a sponsor, partner or local business.",
+            "Share photos from a recent event.",
+            "Introduce a board member or staff person." ]},
+          { name: "Learn With Us", formats: ["Carousel", "Text post"], prompts: [
+            "Share a fact about your cause that most people don't know.",
+            "Bust a common myth about your cause.",
+            "Share 3 easy ways people can help that cost nothing.",
+            "Answer a question you get asked all the time." ]},
+          { name: "The Ask", formats: ["Graphic", "Carousel"], prompts: [
+            "Ask for donations with one clear goal and a deadline.",
+            "Recruit volunteers for a specific date or role.",
+            "Promote an upcoming event.",
+            "Share your wish list: supplies, services or skills you need." ]}
+        ]
+      }
+    };
+
+    var FREQS = {
+      2: { label: "2x a week", hint: "Easy to keep up", days: ["Tue", "Thu"], pkg: "sidekick" },
+      3: { label: "3x a week", hint: "The sweet spot", days: ["Mon", "Wed", "Fri"], pkg: "copilot" },
+      5: { label: "5x a week", hint: "Going for growth", days: ["Mon", "Tue", "Wed", "Thu", "Fri"], pkg: "fullteam" }
+    };
+
+    var $ = function (id) { return document.getElementById(id); };
+    var state = { type: null, freq: null, shuffle: 0 };
+
+    function radio(container, items, key) {
+      container.innerHTML = "";
+      Object.keys(items).forEach(function (k) {
+        var it = items[k], b = document.createElement("button");
+        b.type = "button"; b.className = "choice"; b.setAttribute("role", "radio");
+        b.setAttribute("aria-checked", String(String(state[key]) === k));
+        b.innerHTML = key === "type"
+          ? '<span class="emoji" aria-hidden="true">' + it.emoji + '</span><span>' + it.label + '<small>' + it.hint + '</small></span>'
+          : '<span class="big">' + it.label + '</span><small>' + it.hint + '</small>';
+        b.addEventListener("click", function () {
+          state[key] = k;
+          Array.prototype.forEach.call(container.children, function (c) { c.setAttribute("aria-checked", "false"); });
+          b.setAttribute("aria-checked", "true");
+          var ready = state.type && state.freq;
+          $("buildBtn").disabled = !ready;
+          $("buildHint").textContent = ready ? "Ready when you are." : "Pick both and we'll get to work.";
+        });
+        container.appendChild(b);
+      });
+    }
+
+    function roundTo5(n) { return Math.max(5, Math.round(n / 5) * 5); }
+    function fmtTime(m) { var h = Math.floor(m / 60), r = m % 60; return (h ? h + " hr" + (h > 1 ? "s" : "") : "") + (h && r ? " " : "") + (r ? r + " min" : ""); }
+
+    function buildPosts() {
+      var t = TYPES[state.type], f = FREQS[state.freq], posts = [], i = 0;
+      for (var w = 0; w < 4; w++) {
+        f.days.forEach(function (day) {
+          var pIdx = i % 5, round = Math.floor(i / 5);
+          var p = t.pillars[pIdx];
+          posts.push({
+            week: w + 1, day: day, pillar: p.name, color: COLORS[pIdx],
+            prompt: p.prompts[(round + state.shuffle) % p.prompts.length],
+            format: p.formats[(round + state.shuffle) % p.formats.length]
+          });
+          i++;
+        });
+      }
+      return posts;
+    }
+
+    function render() {
+      var t = TYPES[state.type], f = FREQS[state.freq], posts = buildPosts(), n = posts.length;
+      $("planTitle").textContent = n + " Post Ideas for Your " + t.label;
+      $("planSub").textContent = f.label + " for 4 weeks, rotating through 5 content pillars so you're helpful most of the time and selling about 1 post in 5.";
+
+      $("legend").innerHTML = t.pillars.map(function (p, i) {
+        return '<li class="pill" style="background:' + COLORS[i] + '">' + p.name + '</li>';
+      }).join("");
+
+      var steps = [
+        { m: roundTo5(10 + n), t: "Pick and plan", d: "Read through your ideas below, swap any that don't fit, and jot a one-line angle for each." },
+        { m: roundTo5(n * 5), t: "Write the captions", d: "Hook first, then the point, then one call to action. Don't edit yet, just get them down." },
+        { m: roundTo5(n * 6), t: "Make the graphics", d: "Use 2 or 3 Canva templates and swap the words and photos. Same look, way less deciding." },
+        { m: roundTo5(n * 1.5), t: "Schedule it all", d: "Load everything into Meta Business Suite (free) and set the dates. Then close the laptop. You're done for the month." }
+      ];
+      var total = steps.reduce(function (a, s) { return a + s.m; }, 0);
+      $("batchTitle").innerHTML = 'Your batch day: about ' + fmtTime(total);
+      $("batchSteps").innerHTML = steps.map(function (s) {
+        return '<li><span class="mins">' + fmtTime(s.m) + '</span><span><strong>' + s.t + '</strong>' + s.d + '</span></li>';
+      }).join("");
+      $("batchTip").textContent = total > 180
+        ? "That's a lot for one sitting. Split it into two sessions: plan and write one day, design and schedule the next."
+        : "Put it on your calendar like a client appointment. Coffee recommended.";
+
+      var html = "";
+      for (var w = 1; w <= 4; w++) {
+        html += '<section class="week"><h3>Week ' + w + '</h3><div class="posts">';
+        posts.filter(function (p) { return p.week === w; }).forEach(function (p) {
+          html += '<article class="post"><div class="top"><span class="day">' + p.day + '</span><span class="pill" style="background:' + p.color + '">' + p.pillar + '</span></div>' +
+                  '<p>' + p.prompt + '</p><span class="fmt">Format: <strong>' + p.format + '</strong></span></article>';
+        });
+        html += '</div></section>';
+      }
+      $("weeks").innerHTML = html;
+
+      renderOffer($("offer"), {
+        from: "batch-plan",
+        pkg: f.pkg,
+        fitLine: "Rather skip batch day altogether? That's literally our job. Take a look at {pkg}",
+        message: "Hi! I made a Batch Plan for my " + t.label.toLowerCase() + " (" + f.label + "). I'd love a free Social Check-Up. Here's my page: "
+      });
+      return posts;
+    }
+
+    function asText() {
+      var t = TYPES[state.type], f = FREQS[state.freq], posts = buildPosts();
+      var out = "THE BATCH PLAN: " + t.label + ", " + f.label + "\n";
+      for (var w = 1; w <= 4; w++) {
+        out += "\nWEEK " + w + "\n";
+        posts.filter(function (p) { return p.week === w; }).forEach(function (p) {
+          out += p.day + " | " + p.pillar + " | " + p.format + "\n   " + p.prompt + "\n";
+        });
+      }
+      return out + "\nMade with The Batch Plan by Kalite Media: kalitemedia.com/batch-plan\n";
+    }
+
+    radio($("typeChoices"), TYPES, "type");
+    radio($("freqChoices"), FREQS, "freq");
+
+    // Allow links like /batch-plan/?type=vr (the Vibe Check sends people here this way)
+    var qp = new URLSearchParams(location.search).get("type");
+    if (qp && TYPES[qp]) {
+      state.type = qp; radio($("typeChoices"), TYPES, "type");
+    }
+
+    $("buildBtn").addEventListener("click", function () {
+      state.shuffle = 0; render();
+      $("plan").hidden = false;
+      $("builder").hidden = true;
+      window.scrollTo({ top: $("plan").offsetTop - 70, behavior: "smooth" });
+      $("planTitle").focus({ preventScroll: true });
+    });
+    $("shuffleBtn").addEventListener("click", function () { state.shuffle++; render(); $("copyMsg").textContent = "Fresh ideas, same structure."; });
+    $("printBtn").addEventListener("click", function () { window.print(); });
+    $("copyBtn").addEventListener("click", function () {
+      var txt = asText();
+      if (navigator.clipboard) navigator.clipboard.writeText(txt).then(function () { $("copyMsg").textContent = "Copied! Paste it into your notes or a doc."; }, function () { $("copyMsg").textContent = "Couldn't copy. Try Print or Save as PDF instead."; });
+    });
+    $("editBtn").addEventListener("click", function () {
+      $("plan").hidden = true; $("builder").hidden = false; $("copyMsg").textContent = "";
+      window.scrollTo({ top: $("builder").offsetTop - 90, behavior: "smooth" });
+    });
+  })();
+  </script>
+</body>
+</html>
