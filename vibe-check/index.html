@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Vibe Check: Free Social Media Quiz | Kalite Media</title>
+  <meta name="description" content="Is your social media giving ghost town, sales pitch, or rising star? Take our free 2-minute Vibe Check and get 3 fixes made for your business. No email needed.">
+  <link rel="canonical" href="https://kalitemedia.com/vibe-check/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The Vibe Check: What's Your Social Media Giving?">
+  <meta property="og:description" content="A free 2-minute quiz for small businesses, vacation rentals, creators and non-profits. Get your social media vibe plus 3 fixes you can use this week.">
+  <meta property="og:url" content="https://kalitemedia.com/vibe-check/">
+  <meta property="og:image" content="https://kalitemedia.com/images/logo.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/png" href="/images/orange-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Yeseva+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/tools.css">
+  <style>
+    .quiz{margin-top:8px}
+    .progress{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+    .bar{flex:1;height:12px;border:2px solid var(--ink);border-radius:999px;background:var(--cream);overflow:hidden}
+    .bar span{display:block;height:100%;background:var(--orange);width:0;transition:width .3s ease}
+    .count{font-size:13px;font-weight:700;letter-spacing:.1em;white-space:nowrap}
+    .q-title{font-family:var(--display);font-weight:400;font-size:clamp(24px,4.4vw,32px);line-height:1.18;margin:0 0 20px;letter-spacing:0}
+    .q-actions{display:flex;justify-content:space-between;align-items:center;margin-top:18px;min-height:36px}
+    .start-list{list-style:none;padding:0;margin:22px auto 26px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+    .start-list li{background:var(--cream);border:2px solid var(--ink);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600}
+    .result-head{text-align:center}
+    .result-emoji{font-size:54px;line-height:1;letter-spacing:0}
+    .result-head h2{font-family:var(--display);font-weight:400;font-size:clamp(34px,6.5vw,50px);line-height:1.08;margin:10px 0 6px;letter-spacing:0}
+    .result-head .tagline{font-style:italic;font-size:19px;margin:0}
+    .section-title{font-family:var(--display);font-weight:400;font-size:24px;margin:30px 0 12px;letter-spacing:0}
+    .fixes{list-style:none;padding:0;margin:0;display:grid;gap:12px;counter-reset:fix}
+    .fixes li{position:relative;background:var(--cream);border:2px solid var(--ink);border-radius:18px;padding:16px 16px 16px 62px;counter-increment:fix}
+    .fixes li::before{content:counter(fix);position:absolute;left:14px;top:14px;width:34px;height:34px;border-radius:50%;background:var(--blue);border:2px solid var(--ink);font-family:var(--display);display:flex;align-items:center;justify-content:center;font-size:17px}
+    .mix{display:grid;gap:8px;margin-top:8px}
+    .mix-row{display:grid;grid-template-columns:150px 1fr 44px;align-items:center;gap:10px;font-size:14px}
+    .mix-row .track{height:12px;border-radius:999px;background:var(--cream);border:2px solid var(--ink);overflow:hidden}
+    .mix-row .fill{height:100%;background:var(--green)}
+    .mix-row.top .fill{background:var(--orange)}
+    .mix-row .pct{text-align:right;font-weight:700}
+    @media(max-width:520px){.mix-row{grid-template-columns:112px 1fr 40px;font-size:13px}}
+    .result-actions{display:flex;flex-wrap:wrap;gap:12px 22px;justify-content:center;margin-top:26px}
+    [hidden]{display:none!important}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a href="/" aria-label="Kalite Media home"><img src="/images/orange-icon" alt="Kalite Media"></a>
+      <nav aria-label="Primary">
+        <a href="/" class="hide-sm">Home</a>
+        <a href="/vibe-check/" aria-current="page">Vibe Check</a>
+        <a href="/batch-plan/">Batch Plan</a>
+        <a href="/#contact" class="hide-sm">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="dot" style="width:180px;height:180px;background:var(--pink);left:-60px;top:30px"></span>
+      <span class="dot" style="width:140px;height:140px;background:var(--green);right:-50px;top:120px"></span>
+      <p class="label">Free tool · Takes 2 minutes</p>
+      <h1 class="display">The Vibe Check</h1>
+      <p class="lead">What's your social media really giving? Answer 7 quick questions and we'll tell you, plus 3 fixes you can actually do this week.</p>
+    </section>
+
+    <div class="page">
+      <!-- Start screen -->
+      <div id="start" class="card" style="text-align:center">
+        <h2 class="display" style="font-size:28px;margin:0 0 6px">Ghost town? Sales pitch? Rising star?</h2>
+        <p style="margin:0 auto;max-width:520px">There are 5 social media vibes. Most businesses are one of them, and each one needs a different fix. Let's find yours.</p>
+        <ul class="start-list" aria-label="What you get">
+          <li>✓ No email needed</li>
+          <li>✓ Honest answer</li>
+          <li>✓ 3 fixes for your business</li>
+        </ul>
+        <button class="btn orange" id="startBtn" type="button">Check My Vibe →</button>
+      </div>
+
+      <!-- Questions -->
+      <div id="quiz" class="card quiz" hidden>
+        <div class="progress">
+          <div class="bar" aria-hidden="true"><span id="barFill"></span></div>
+          <span class="count" id="count" aria-live="polite"></span>
+        </div>
+        <fieldset style="border:0;padding:0;margin:0">
+          <legend class="q-title" id="qTitle"></legend>
+          <div class="choices" id="choices"></div>
+        </fieldset>
+        <div class="q-actions">
+          <button class="link-btn" id="backBtn" type="button">← Back</button>
+          <span></span>
+        </div>
+      </div>
+
+      <!-- Result -->
+      <div id="result" hidden>
+        <div class="card">
+          <div class="result-head">
+            <p class="label" style="color:var(--orange-text);margin:0 0 12px">Your vibe is…</p>
+            <div class="result-emoji" id="rEmoji" aria-hidden="true"></div>
+            <h2 id="rName" tabindex="-1"></h2>
+            <p class="tagline" id="rTagline"></p>
+          </div>
+
+          <h3 class="section-title">The honest read</h3>
+          <p id="rDiagnosis" style="margin:0"></p>
+
+          <h3 class="section-title">3 fixes to try this week</h3>
+          <ol class="fixes" id="rFixes"></ol>
+
+          <h3 class="section-title">Your vibe mix</h3>
+          <p style="margin:0 0 6px;font-size:14px">Nobody is just one thing. Here's how your answers stacked up.</p>
+          <div class="mix" id="rMix"></div>
+        </div>
+
+        <div class="offer" id="offer" style="margin-top:44px"></div>
+
+        <div class="result-actions no-print">
+          <a class="btn" id="toBatch" href="/batch-plan/">Plan My Month With The Batch Plan</a>
+        </div>
+        <div class="result-actions no-print" style="margin-top:14px">
+          <button class="link-btn" id="shareBtn" type="button">Send this quiz to a friend</button>
+          <button class="link-btn" id="retakeBtn" type="button">Retake the quiz</button>
+        </div>
+        <p id="shareMsg" class="cross" role="status" style="margin-top:8px"></p>
+      </div>
+
+      <p class="cross" id="crossStart">Already know your vibe? <a href="/batch-plan/">Get a month of post ideas with The Batch Plan</a>.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <a href="/"><img src="/images/logo-icon" alt="Kalite Media icon"></a>
+    <div class="name">Kalite Media</div>
+    <p>Helping your business show up like it means it.</p>
+    <small>© 2026 Kalite Media. All rights reserved.</small>
+  </footer>
+
+  <script src="/assets/tools.js"></script>
+  <script>
+  (function () {
+    /* ---------- Business types ---------- */
+    var TYPES = {
+      small:     { label: "Small business",   emoji: "🛍️", hint: "Shops, services, local pros", win: "a new customer", wins: "customers" },
+      vr:        { label: "Vacation rental",  emoji: "🏡", hint: "Hosts and property managers", win: "a booking", wins: "bookings" },
+      creator:   { label: "Content creator",  emoji: "🎨", hint: "Creators, artists, UGC", win: "a brand deal or sale", wins: "opportunities" },
+      nonprofit: { label: "Non-profit",       emoji: "💛", hint: "Charities, rescues, community groups", win: "a donor or volunteer", wins: "supporters" }
+    };
+
+    /* ---------- Questions ----------
+       Each answer adds points to one or more vibes. Ghost and Perfectionist answers
+       carry a little more weight on ties, because not posting is the bigger problem. */
+    var QUESTIONS = [
+      { id: "type", title: "First things first. What kind of business are we talking about?", type: true },
+      { title: "Be honest. How often are you posting right now?", a: [
+        ["Posting? I barely know her. It's been a minute.", { ghost: 2 }],
+        ["A lot, and most of it says \"book now,\" \"shop now\" or \"donate now\"", { salesy: 2 }],
+        ["I have drafts saved… they just never get posted", { perfect: 2 }],
+        ["Pretty often, but it feels like I'm talking to myself", { loud: 2 }],
+        ["On a schedule, most weeks", { rising: 2 }]
+      ]},
+      { title: "Scroll through your last 6 posts. What do you see?", a: [
+        ["Offers, prices and links. Lots of links.", { salesy: 2 }],
+        ["There aren't 6 posts. Or they're from last year.", { ghost: 2 }],
+        ["Trends, quotes and reposts that could be anyone's", { loud: 2 }],
+        ["A mix: tips, behind the scenes, real people, the odd offer", { rising: 2 }],
+        ["Gorgeous posts… that each took a whole afternoon", { perfect: 2 }]
+      ]},
+      { title: "Someone leaves a comment. What happens next?", a: [
+        ["I reply the same day and keep the chat going", { rising: 1 }],
+        ["I see it a week later and feel bad", { ghost: 1 }],
+        ["I reply with a link to book or buy", { salesy: 1 }],
+        ["I rewrite my reply three times before sending it", { perfect: 1 }],
+        ["Comments? What comments?", { loud: 1.5 }]
+      ]},
+      { title: "What's the most annoying part of social media for you?", a: [
+        ["Finding the time. Every week. Forever.", { ghost: 2 }],
+        ["I post and nothing happens. Crickets.", { loud: 2 }],
+        ["People like my posts but never actually buy, book or sign up", { salesy: 2 }],
+        ["Nothing ever feels good enough to post", { perfect: 2 }],
+        ["It's going okay. I just want it to grow faster.", { rising: 2 }]
+      ]},
+      { title: "Open your profile like a stranger would. Your bio…", a: [
+        ["Hasn't been touched since the day I set it up", { ghost: 1 }],
+        ["Is basically a price list and a link", { salesy: 1 }],
+        ["Has been rewritten so many times I've lost count", { perfect: 1 }],
+        ["Is cute, but doesn't really say what we do or who it's for", { loud: 1 }],
+        ["Says who we help, what we do and how to reach us", { rising: 1 }]
+      ]},
+      { title: "In the last 3 months, has social media brought you {win}?", a: [
+        ["Yes, more than one!", { rising: 2 }],
+        ["Maybe one? Hard to tell.", { loud: 1 }],
+        ["Not that I know of", { loud: 1, salesy: 1 }],
+        ["I'm not posting enough to know", { ghost: 1.5 }]
+      ]}
+    ];
+
+    /* ---------- Results ---------- */
+    var ORDER = ["ghost", "perfect", "salesy", "loud", "rising"]; // tie-break: biggest problem first
+    var VIBES = {
+      ghost: {
+        name: "The Ghost Poster", emoji: "👻", pkg: "sidekick",
+        tagline: "Your page is giving \"out of office.\"",
+        fitLine: "Honestly? This sounds like a {pkg} situation.",
+        diagnosis: "You know social media matters. You've also got a business to run, so posting keeps sliding to tomorrow, and tomorrow turns into March. Here's the catch: when someone checks you out and your last post is from months ago, they start to wonder if you're still around. Silence online reads as \"closed,\" even when you're busier than ever.",
+        fixes: [
+          "Pick a rhythm you can actually keep. Two posts a week, every week, beats seven posts one week and zero for a month. Put them in your calendar like real appointments.",
+          "Batch it. Block one hour, plan a month of posts in one sitting, and schedule them in Meta Business Suite (it's free). Future you will be thrilled."
+        ],
+        byType: {
+          small: "Keep a running \"post ideas\" note on your phone. Every question a customer asks you is a post waiting to happen.",
+          vr: "Every guest turnover is free content. Snap 3 photos of the fresh setup each time and you'll never run out of posts.",
+          creator: "Repurpose what you've already made. One good post can become a carousel, a story and a quote graphic. Same idea, three posts.",
+          nonprofit: "Ask volunteers to send one photo from every event or shift. A shared album means you're not the only one making content."
+        }
+      },
+      salesy: {
+        name: "The Salesy One", emoji: "💸", pkg: "copilot",
+        tagline: "Every post is a pitch, and people can feel it.",
+        fitLine: "If you'd rather hand off the planning, we'd point you toward {pkg}.",
+        diagnosis: "You're not shy about what you offer, and we love the confidence. But when every post asks for something, people start scrolling past before they even read it. Social works more like a coffee chat than a billboard. People buy from the ones they feel like they know, so give them a reason to get to know you first.",
+        fixes: [
+          "Try the 80/20 rule: 4 posts that help, entertain or show the people behind the business for every 1 post that sells.",
+          "Turn your offers into stories. Instead of \"Book now,\" show the problem you solved for a real person, then mention how others can get the same."
+        ],
+        byType: {
+          small: "Share a customer review or a before-and-after once a week. Let your happy customers do the selling for you.",
+          vr: "Sell the trip, not the listing. Post the sunset spot, the best local tacos, the morning coffee view. Guests book the feeling first.",
+          creator: "Give your best tips away for free. The more people learn from you, the more they trust your paid stuff and your brand deals.",
+          nonprofit: "Show the impact before you ask. Share one story of someone you've helped for every donation ask."
+        }
+      },
+      perfect: {
+        name: "The Perfectionist", emoji: "✨", pkg: "sidekick",
+        tagline: "Your drafts folder is a masterpiece nobody's seen.",
+        fitLine: "If you want it done (and done well) without the overthinking, {pkg} is a great fit.",
+        diagnosis: "You care about how things look, and it shows. The problem is that \"not quite ready\" has quietly become a full-time hiding spot. Nobody can fall for posts that live in your camera roll. And honestly? Your audience would rather see the real you every week than a perfect version once a month.",
+        fixes: [
+          "Set a 20-minute timer per post. When it rings, it's done. Good and posted beats perfect and saved.",
+          "Make 3 go-to Canva templates (a tip, a review, a photo post) and reuse them. Same look every time, way less deciding."
+        ],
+        byType: {
+          small: "Behind the scenes doesn't need to be pretty. A quick photo of your workspace or a work-in-progress often gets more love than a polished graphic.",
+          vr: "Phone photos in good daylight are plenty. Shoot near a window in the morning, skip the heavy filters, and post.",
+          creator: "Your audience followed you for you. Post the unfinished thought, the honest take, the \"here's what I'm trying.\" That's the relatable stuff.",
+          nonprofit: "Real beats polished for non-profits. A candid photo from today's event builds more trust than a perfect graphic next month."
+        }
+      },
+      loud: {
+        name: "Loud but Invisible", emoji: "📢", pkg: "copilot",
+        tagline: "You're showing up. The algorithm just hasn't noticed yet.",
+        fitLine: "If you want a plan that gets you seen, {pkg} is where we'd start.",
+        diagnosis: "Credit where it's due: you're posting, which is more than most. But the posts aren't landing, and that usually means they're a little too general. If a post could have come from any business like yours, people (and the algorithm) scroll right past it. The fix isn't posting more. It's posting more like you.",
+        fixes: [
+          "Get specific. Swap \"Happy Monday!\" for something only you could post: a real customer question, a behind-the-scenes photo, a strong opinion about your industry.",
+          "Start conversations, not announcements. End posts with an easy question, then spend 10 minutes a day replying and commenting on other accounts in your area or niche."
+        ],
+        byType: {
+          small: "Make sure your bio says exactly who you help and where. \"Bakery in Miami\" finds more customers than \"Spreading sweetness daily.\"",
+          vr: "Use your location everywhere. Tag the town, the beach, the local spots. People search for places, not property names.",
+          creator: "Pick 3 topics you want to be known for and stick to them, so new people instantly get why they should follow you.",
+          nonprofit: "Tag your partners, sponsors and volunteers in every post you can. Their followers become your new supporters."
+        }
+      },
+      rising: {
+        name: "The Rising Star", emoji: "🌟", pkg: "fullteam",
+        tagline: "You've got the basics down. Now let's turn it up.",
+        fitLine: "When you're ready to grow without doing it all yourself, {pkg} is built for that.",
+        diagnosis: "Look at you! You post consistently, mix it up and actually talk to people, which already puts you ahead of most. The next step is turning that good presence into a steady stream of {wins}. That's where strategy, tracking and time start to matter more than effort.",
+        fixes: [
+          "Track what brings in {wins}, not just likes. Check your insights once a month and do more of whatever got people to message, click or save.",
+          "Give people a clear next step in your bio and posts: a link, a DM keyword or a freebie. Followers who love you still need to be told what to do next."
+        ],
+        byType: {
+          small: "Ask your happiest customers for a review, then turn each one into a post. Social proof is the shortcut from follower to customer.",
+          vr: "Add a \"book direct\" link to your bio and post about the perks of booking with you: no extra fees, local tips, faster replies.",
+          creator: "Build something you own, like a freebie or an email list. Followers are rented. Your list is yours.",
+          nonprofit: "Make one clear ask a month (donate, volunteer, show up), then post a big thank-you when people do. Gratitude is contagious."
+        }
+      }
+    };
+
+    /* ---------- State + rendering ---------- */
+    var $ = function (id) { return document.getElementById(id); };
+    var step = 0, answers = [], bizType = null;
+
+    function fill(str) {
+      var t = TYPES[bizType] || TYPES.small;
+      return str.replace(/\{win\}/g, t.win).replace(/\{wins\}/g, t.wins);
+    }
+
+    function show(id) {
+      ["start", "quiz", "result"].forEach(function (s) { $(s).hidden = s !== id; });
+      $("crossStart").hidden = id !== "start";
+    }
+
+    function renderQuestion() {
+      var q = QUESTIONS[step];
+      $("barFill").style.width = (step / QUESTIONS.length * 100) + "%";
+      $("count").textContent = (step + 1) + " of " + QUESTIONS.length;
+      $("qTitle").textContent = fill(q.title);
+      $("backBtn").style.visibility = step === 0 ? "hidden" : "visible";
+      var box = $("choices");
+      box.className = "choices" + (q.type ? " two" : "");
+      box.innerHTML = "";
+      var opts = q.type
+        ? Object.keys(TYPES).map(function (k) { return { key: k, html: '<span class="emoji" aria-hidden="true">' + TYPES[k].emoji + '</span><span>' + TYPES[k].label + '<small>' + TYPES[k].hint + '</small></span>' }; })
+        : q.a.map(function (a, i) { return { key: i, html: '<span>' + a[0] + '</span>' }; });
+      opts.forEach(function (o) {
+        var b = document.createElement("button");
+        b.type = "button"; b.className = "choice"; b.innerHTML = o.html;
+        b.setAttribute("aria-pressed", String(answers[step] === o.key));
+        b.addEventListener("click", function () { choose(o.key, b); });
+        box.appendChild(b);
+      });
+    }
+
+    function choose(key, btn) {
+      answers[step] = key;
+      if (QUESTIONS[step].type) bizType = key;
+      Array.prototype.forEach.call($("choices").children, function (c) { c.setAttribute("aria-pressed", "false"); });
+      btn.setAttribute("aria-pressed", "true");
+      setTimeout(function () {
+        step++;
+        if (step < QUESTIONS.length) { renderQuestion(); $("qTitle").focus && $("quiz").scrollIntoView({ block: "nearest" }); }
+        else showResult();
+      }, 260);
+    }
+
+    function score() {
+      var s = { ghost: 0, salesy: 0, perfect: 0, loud: 0, rising: 0 };
+      QUESTIONS.forEach(function (q, i) {
+        if (q.type || answers[i] == null) return;
+        var pts = q.a[answers[i]][1];
+        Object.keys(pts).forEach(function (k) { s[k] += pts[k]; });
+      });
+      // Rising Star only wins outright. Otherwise the biggest problem wins, ties go to ORDER.
+      var best = ORDER.filter(function (k) { return k !== "rising"; })
+        .reduce(function (a, b) { return s[b] > s[a] ? b : a; });
+      var winner = s.rising > s[best] ? "rising" : best;
+      return { scores: s, winner: winner };
+    }
+
+    function showResult() {
+      var r = score(), v = VIBES[r.winner], t = TYPES[bizType];
+      $("rEmoji").textContent = v.emoji;
+      $("rName").textContent = v.name;
+      $("rTagline").textContent = v.tagline;
+      $("rDiagnosis").textContent = fill(v.diagnosis);
+      $("rFixes").innerHTML = "";
+      v.fixes.concat(v.byType[bizType]).forEach(function (f) {
+        var li = document.createElement("li"); li.textContent = fill(f); $("rFixes").appendChild(li);
+      });
+      var total = Object.keys(r.scores).reduce(function (a, k) { return a + r.scores[k]; }, 0) || 1;
+      $("rMix").innerHTML = "";
+      ORDER.slice().sort(function (a, b) { return r.scores[b] - r.scores[a]; }).forEach(function (k) {
+        var pct = Math.round(r.scores[k] / total * 100);
+        var row = document.createElement("div");
+        row.className = "mix-row" + (k === r.winner ? " top" : "");
+        row.innerHTML = '<span>' + VIBES[k].name.replace(/^The /, "") + '</span><span class="track"><span class="fill" style="width:' + pct + '%"></span></span><span class="pct">' + pct + '%</span>';
+        $("rMix").appendChild(row);
+      });
+      renderOffer($("offer"), {
+        from: "vibe-check",
+        pkg: v.pkg,
+        fitLine: v.fitLine,
+        message: "Hi! I took the Vibe Check and got " + v.name + " (" + t.label.toLowerCase() + "). I'd love a free Social Check-Up. Here's my page: "
+      });
+      $("toBatch").href = "/batch-plan/?type=" + bizType;
+      show("result");
+      window.scrollTo({ top: $("result").offsetTop - 90, behavior: "smooth" });
+      $("rName").focus({ preventScroll: true });
+    }
+
+    $("startBtn").addEventListener("click", function () { step = 0; answers = []; show("quiz"); renderQuestion(); });
+    $("backBtn").addEventListener("click", function () { if (step > 0) { step--; renderQuestion(); } });
+    $("retakeBtn").addEventListener("click", function () { step = 0; answers = []; bizType = null; $("shareMsg").textContent = ""; show("quiz"); renderQuestion(); window.scrollTo({ top: 0, behavior: "smooth" }); });
+    $("shareBtn").addEventListener("click", function () {
+      var url = "https://kalitemedia.com/vibe-check/";
+      var data = { title: "The Vibe Check", text: "Take this free 2-minute quiz and find out what your social media is giving:", url: url };
+      if (navigator.share) { navigator.share(data).catch(function () {}); return; }
+      if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { $("shareMsg").textContent = "Link copied! Paste it to a friend."; });
+      else $("shareMsg").textContent = url;
+    });
+  })();
+  </script>
+</body>
+</html>
