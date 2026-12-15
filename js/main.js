@@ -214,6 +214,15 @@ document.addEventListener('DOMContentLoaded', () => {
     status.style.color = ok ? '#2f7a4b' : '#b3261e';
   };
 
+  // Pre-fill the form when someone arrives from The Vibe Check or The Batch Plan
+  const params = new URLSearchParams(window.location.search);
+  if (params.get('msg')) {
+    form.querySelector('#project').value = params.get('msg');
+    form.querySelector('#help').value = 'Social Media Management';
+    const subj = form.querySelector('input[name="_subject"]');
+    if (subj && params.get('from')) subj.value += ' (via ' + params.get('from') + ')';
+  }
+
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     if (!form.checkValidity()) { form.reportValidity(); return; }
