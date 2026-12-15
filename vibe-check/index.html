@@ -10,9 +10,9 @@
   <meta property="og:title" content="The Vibe Check: What's Your Social Media Giving?">
   <meta property="og:description" content="A free 2-minute quiz for small businesses, vacation rentals, creators and non-profits. Get your social media vibe plus 3 fixes you can use this week.">
   <meta property="og:url" content="https://kalitemedia.com/vibe-check/">
-  <meta property="og:image" content="https://kalitemedia.com/images/logo.png">
-  <meta name="twitter:card" content="summary">
-  <link rel="icon" type="image/png" href="/images/orange-icon">
+  <meta property="og:image" content="https://kalitemedia.com/images/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="/images/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Yeseva+One&display=swap" rel="stylesheet">
@@ -49,7 +49,7 @@
 <body>
   <header class="site-header">
     <div class="wrap">
-      <a href="/" aria-label="Kalite Media home"><img src="/images/orange-icon" alt="Kalite Media"></a>
+      <a href="/" aria-label="Kalite Media home"><img src="/images/logo-mark.webp" alt="Kalite Media"></a>
       <nav aria-label="Primary">
         <a href="/" class="hide-sm">Home</a>
         <a href="/vibe-check/" aria-current="page">Vibe Check</a>
@@ -135,7 +135,7 @@
   </main>
 
   <footer class="site-footer">
-    <a href="/"><img src="/images/logo-icon" alt="Kalite Media icon"></a>
+    <a href="/"><img src="/images/logo-icon-white.webp" alt="Kalite Media icon"></a>
     <div class="name">Kalite Media</div>
     <p>Helping your business show up like it means it.</p>
     <small>© 2026 Kalite Media. All rights reserved.</small>
@@ -367,8 +367,6 @@
       });
       renderOffer($("offer"), {
         from: "vibe-check",
-        pkg: v.pkg,
-        fitLine: v.fitLine,
         message: "Hi! I took the Vibe Check and got " + v.name + " (" + t.label.toLowerCase() + "). I'd love a free Social Check-Up. Here's my page: "
       });
       $("toBatch").href = "/batch-plan/?type=" + bizType;

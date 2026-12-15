@@ -10,9 +10,9 @@
   <meta property="og:title" content="The Batch Plan: A Month of Post Ideas in 30 Seconds">
   <meta property="og:description" content="A free content planner for small businesses, vacation rentals, creators and non-profits. Get 4 weeks of post ideas and a batch day plan.">
   <meta property="og:url" content="https://kalitemedia.com/batch-plan/">
-  <meta property="og:image" content="https://kalitemedia.com/images/logo.png">
-  <meta name="twitter:card" content="summary">
-  <link rel="icon" type="image/png" href="/images/orange-icon">
+  <meta property="og:image" content="https://kalitemedia.com/images/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="/images/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Yeseva+One&display=swap" rel="stylesheet">
@@ -59,7 +59,7 @@
 <body>
   <header class="site-header">
     <div class="wrap">
-      <a href="/" aria-label="Kalite Media home"><img src="/images/orange-icon" alt="Kalite Media"></a>
+      <a href="/" aria-label="Kalite Media home"><img src="/images/logo-mark.webp" alt="Kalite Media"></a>
       <nav aria-label="Primary">
         <a href="/" class="hide-sm">Home</a>
         <a href="/vibe-check/">Vibe Check</a>
@@ -94,7 +94,7 @@
 
       <div id="plan" hidden>
         <div class="plan-head">
-          <p class="label" style="color:var(--orange-text);margin:0">Your month, sorted</p>
+          <p class="label" style="color:var(--orange-text);margin:0 auto;text-align:center">Your month, sorted</p>
           <h2 id="planTitle" tabindex="-1"></h2>
           <p id="planSub"></p>
           <ul class="legend" id="legend" aria-label="Content pillars"></ul>
@@ -124,7 +124,7 @@
   </main>
 
   <footer class="site-footer">
-    <a href="/"><img src="/images/logo-icon" alt="Kalite Media icon"></a>
+    <a href="/"><img src="/images/logo-icon-white.webp" alt="Kalite Media icon"></a>
     <div class="name">Kalite Media</div>
     <p>Helping your business show up like it means it.</p>
     <small>© 2026 Kalite Media. All rights reserved.</small>
@@ -346,8 +346,6 @@
 
       renderOffer($("offer"), {
         from: "batch-plan",
-        pkg: f.pkg,
-        fitLine: "Rather skip batch day altogether? That's literally our job. Take a look at {pkg}",
         message: "Hi! I made a Batch Plan for my " + t.label.toLowerCase() + " (" + f.label + "). I'd love a free Social Check-Up. Here's my page: "
       });
       return posts;

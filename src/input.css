@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  Custom styles for the Kalite Media site.
+  After editing this file or adding new Tailwind classes to index.html,
+  rebuild the stylesheet with:  npm run build:css
+*/
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+  body { @apply bg-cream font-sans text-ink antialiased; }
+}
+
+@layer components {
+  .kicker { @apply mb-4 text-xs font-bold uppercase tracking-[0.22em] text-coral; }
+  .section-title { @apply font-display text-3xl leading-tight text-ink md:text-[44px]; }
+  .section-intro { @apply mt-5 text-lg leading-8 text-ink/75; }
+  .section-pad { @apply px-5 py-20 md:px-6 md:py-28; }
+  .soft-shadow { box-shadow: 0 14px 34px rgba(47, 62, 70, 0.08); }
+
+  .btn { @apply inline-flex items-center justify-center rounded-full px-7 py-4 font-semibold transition duration-300 hover:-translate-y-0.5; }
+  .btn-primary { @apply btn bg-coral text-white hover:opacity-90; }
+  .btn-outline { @apply btn border border-coral text-coral hover:bg-[#fff2ec]; }
+
+  .focus-ring:focus-visible { outline: 3px solid rgba(254, 121, 61, 0.55); outline-offset: 3px; }
+
+  .nav-link { @apply relative text-sm font-semibold uppercase tracking-[0.08em] text-ink; }
+  .nav-link::after { content: ""; @apply absolute -bottom-2 left-0 h-0.5 w-0 bg-coral transition-all duration-200; }
+  .nav-link:hover::after { @apply w-full; }
+
+  .blob { position: absolute; border-radius: 40% 60% 50% 50%; opacity: 0.65; z-index: 0; }
+
+  .icon { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+  .icon-fill { fill: currentColor; stroke: none; }
+
+  /* Service cards: collapsed details are hidden from screen readers too */
+  .service-card .details { max-height: 0; overflow: hidden; visibility: hidden; transition: max-height 0.35s ease, visibility 0s linear 0.35s; }
+  .service-card.open .details { max-height: 240px; visibility: visible; transition: max-height 0.35s ease, visibility 0s; }
+  .service-card .chev { transition: transform 0.25s ease; }
+  .service-card.open .chev { transform: rotate(180deg); }
+
+  /* Portfolio cards */
+  .portfolio-card img { transition: transform 0.45s ease; }
+  .portfolio-card:hover img, .portfolio-card:focus-visible img { transform: scale(1.05); }
+  .portfolio-label { background: linear-gradient(to top, rgba(47, 62, 70, 0.92) 0%, rgba(47, 62, 70, 0.7) 45%, rgba(47, 62, 70, 0) 100%); }
+
+  .testimonial-slide { display: none; }
+  .testimonial-slide.active { display: block; }
+  .dot.active { @apply scale-125 bg-coral; }
+
+  .form-field { @apply w-full rounded-2xl border border-sage bg-[#fffdfc] px-4 py-3 focus:outline-none focus:ring-2 focus:ring-coral/40; }
+  .form-label { @apply mb-2 block font-semibold text-ink; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}

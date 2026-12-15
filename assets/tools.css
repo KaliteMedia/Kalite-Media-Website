@@ -74,7 +74,7 @@ button{font:inherit;color:inherit}
 .offer .tag{position:absolute;top:-17px;left:50%;transform:translateX(-50%);white-space:nowrap}
 .offer h3{font-family:var(--display);font-weight:400;font-size:28px;line-height:1.15;margin:8px 0 8px;letter-spacing:0}
 .offer p{margin:0 auto 18px;max-width:520px}
-.offer .fine{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin:16px 0 0}
+.offer .fine{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin:16px auto 0;text-align:center}
 .fit{margin-top:18px;font-style:italic;font-size:15px}
 .fit strong{font-style:normal}
 
