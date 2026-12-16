@@ -15,7 +15,7 @@ window.KALITE = {
   },
   /* Response log: paste the Google Apps Script web app URL here (ends in /exec).
      Leave it empty and nothing is sent anywhere. */
-  sheetUrl: "",
+  sheetUrl: "https://script.google.com/macros/s/AKfycbw2CmWiIMNty2FBLzhWDSBpZYTHFhuxQUVo39urJBelvACEj5PHyo25MqcdJCxBGP8heQ/exec",
   /* Builds a link to the contact form on the home page and pre-fills the message,
      so the person doesn't have to explain where they came from. */
   contactUrl: function (from, message) {
