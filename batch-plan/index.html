@@ -345,7 +345,7 @@
       $("weeks").innerHTML = html;
 
       renderOffer($("offer"), {
-        from: "batch-plan",
+        from: "batch-plan", id: state.id,
         message: "Hi! I made a Batch Plan for my " + t.label.toLowerCase() + " (" + f.label + "). I'd love a free Social Check-Up. Here's my page: "
       });
       return posts;
@@ -373,16 +373,19 @@
     }
 
     $("buildBtn").addEventListener("click", function () {
-      state.shuffle = 0; render();
+      state.shuffle = 0; state.id = KALITE.newId();
+      KALITE.track({ event: "complete", id: state.id, tool: "Batch Plan", type: TYPES[state.type].label, freq: FREQS[state.freq].label, source: KALITE.source() });
+      render();
       $("plan").hidden = false;
       $("builder").hidden = true;
       window.scrollTo({ top: $("plan").offsetTop - 70, behavior: "smooth" });
       $("planTitle").focus({ preventScroll: true });
     });
     $("shuffleBtn").addEventListener("click", function () { state.shuffle++; render(); $("copyMsg").textContent = "Fresh ideas, same structure."; });
-    $("printBtn").addEventListener("click", function () { window.print(); });
+    $("printBtn").addEventListener("click", function () { KALITE.track({ event: "saved", id: state.id, how: "Printed or PDF" }); window.print(); });
     $("copyBtn").addEventListener("click", function () {
       var txt = asText();
+      KALITE.track({ event: "saved", id: state.id, how: "Copied" });
       if (navigator.clipboard) navigator.clipboard.writeText(txt).then(function () { $("copyMsg").textContent = "Copied! Paste it into your notes or a doc."; }, function () { $("copyMsg").textContent = "Couldn't copy. Try Print or Save as PDF instead."; });
     });
     $("editBtn").addEventListener("click", function () {

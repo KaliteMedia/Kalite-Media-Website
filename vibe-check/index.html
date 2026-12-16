@@ -365,8 +365,15 @@
         row.innerHTML = '<span>' + VIBES[k].name.replace(/^The /, "") + '</span><span class="track"><span class="fill" style="width:' + pct + '%"></span></span><span class="pct">' + pct + '%</span>';
         $("rMix").appendChild(row);
       });
+      var id = KALITE.newId(), qa = {};
+      QUESTIONS.forEach(function (q, i) { if (!q.type) qa["q" + (i + 1)] = q.a[answers[i]][0]; });
+      KALITE.track({
+        event: "complete", id: id, tool: "Vibe Check", type: t.label, result: v.name, answers: qa,
+        mix: ORDER.map(function (k) { return VIBES[k].name.replace(/^The /, "") + " " + Math.round(r.scores[k] / total * 100) + "%"; }).join(", "),
+        source: KALITE.source()
+      });
       renderOffer($("offer"), {
-        from: "vibe-check",
+        from: "vibe-check", id: id,
         message: "Hi! I took the Vibe Check and got " + v.name + " (" + t.label.toLowerCase() + "). I'd love a free Social Check-Up. Here's my page: "
       });
       $("toBatch").href = "/batch-plan/?type=" + bizType;
