@@ -30,7 +30,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&amp;family=Yeseva+One&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&amp;family=DM+Serif+Display&amp;family=Josefin+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 
   <script type="application/ld+json">
@@ -49,8 +49,8 @@
       "https://www.linkedin.com/company/kalite-media"
     ],
     "makesOffer": [
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Organic Social Media Marketing" }, "priceSpecification": { "@type": "UnitPriceSpecification", "price": 350, "priceCurrency": "USD", "unitText": "MONTH", "description": "Starting price" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Virtual and Admin Assistance" }, "priceSpecification": { "@type": "UnitPriceSpecification", "price": 350, "priceCurrency": "USD", "unitText": "MONTH", "description": "Starting price" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Organic Social Media Marketing" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Virtual and Admin Assistance" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Website Design" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Graphic Design" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Portfolio Design" } }
@@ -75,6 +75,11 @@
     <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01"/></symbol>
     <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
     <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="m12 19 7-7 3 3-7 7-3-3z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5zM2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></symbol>
+    <symbol id="i-inbox" viewBox="0 0 24 24"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></symbol>
   </svg>
 
   <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[200] focus:rounded-full focus:bg-ink focus:px-5 focus:py-3 focus:text-white">Skip to content</a>
@@ -86,10 +91,9 @@
       </a>
       <nav class="hidden items-center gap-8 lg:flex" aria-label="Primary">
         <a href="#about" class="nav-link focus-ring">About</a>
-        <a href="#services" class="nav-link focus-ring">Services</a>
-        <a href="#process" class="nav-link focus-ring">How It Works</a>
         <a href="#portfolio" class="nav-link focus-ring">Work</a>
-        <a href="#testimonials" class="nav-link focus-ring">Testimonials</a>
+        <a href="#services" class="nav-link focus-ring">Services</a>
+        <a href="#contact" class="nav-link focus-ring">Contact</a>
         <a href="#free-tools" class="nav-link focus-ring">Free Tools</a>
       </nav>
       <a href="#contact" class="btn-primary hidden px-5 py-3 text-sm focus-ring lg:inline-flex">Let's Work Together</a>
@@ -98,12 +102,11 @@
       </button>
     </div>
     <div id="mobileMenu" class="hidden border-t border-[#eadfd9] px-5 py-4 lg:hidden">
-      <nav class="flex flex-col gap-4" aria-label="Mobile">
+      <nav class="flex flex-col gap-4 font-label" aria-label="Mobile">
         <a href="#about" class="font-semibold uppercase tracking-[0.12em]">About</a>
-        <a href="#services" class="font-semibold uppercase tracking-[0.12em]">Services</a>
-        <a href="#process" class="font-semibold uppercase tracking-[0.12em]">How It Works</a>
         <a href="#portfolio" class="font-semibold uppercase tracking-[0.12em]">Work</a>
-        <a href="#testimonials" class="font-semibold uppercase tracking-[0.12em]">Testimonials</a>
+        <a href="#services" class="font-semibold uppercase tracking-[0.12em]">Services</a>
+        <a href="#contact" class="font-semibold uppercase tracking-[0.12em]">Contact</a>
         <a href="#free-tools" class="font-semibold uppercase tracking-[0.12em]">Free Tools</a>
         <a href="#contact" class="btn-primary mt-2 w-fit px-5 py-3 text-sm">Let's Work Together</a>
       </nav>
@@ -114,216 +117,27 @@
     <!-- Hero -->
     <section id="top" class="relative overflow-hidden px-5 py-20 md:px-8 md:py-32">
       <div class="blob -left-16 top-16 h-52 w-52 bg-blush" aria-hidden="true"></div>
-      <div class="blob right-[-70px] top-32 h-44 w-44 bg-sage" aria-hidden="true"></div>
-      <div class="relative z-10 mx-auto max-w-5xl text-center">
-        <p class="kicker mb-6">Small business support, minus the chaos</p>
-        <h1 class="mx-auto max-w-4xl font-display text-[38px] leading-[1.1] sm:text-5xl md:text-[56px] md:leading-[1.08]">Your go-to for making your business look like it has its life together.</h1>
-        <p class="mx-auto mt-7 max-w-2xl text-lg leading-8 tracking-wide text-ink/75 md:text-xl">Making your business look good, run smoother, and feel a little less overwhelming.</p>
-        <div class="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
-          <a href="#contact" class="btn-primary focus-ring">Let's Get Started</a>
-          <a href="#portfolio" class="btn-outline focus-ring">See Our Work</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- About -->
-    <section id="about" class="section-pad bg-sky/15">
-      <div class="mx-auto grid max-w-6xl items-center gap-12 md:grid-cols-2 md:gap-16">
-        <div class="relative">
-          <div class="absolute -bottom-4 -left-4 h-32 w-32 rounded-[32px] bg-blush opacity-70" aria-hidden="true"></div>
-          <div class="absolute -right-5 -top-5 h-24 w-24 rounded-full bg-sage opacity-70" aria-hidden="true"></div>
-          <div class="soft-shadow relative overflow-hidden rounded-[28px]">
-            <img src="images/about-logo.webp" alt="Kalite Media logo: a white crescent moon, stars, and clouds on an orange background" width="900" height="1125" loading="lazy" decoding="async" class="h-[420px] w-full object-cover md:h-[480px]">
-          </div>
-        </div>
-        <div>
-          <p class="kicker">About us</p>
-          <h2 class="section-title">Hi, we're Kalite Media!</h2>
-          <p class="mt-6 text-lg leading-8">We help small businesses, entrepreneurs, and non-profit organizations show up consistently without the stress of doing it all themselves. From content creation to social media management to website design and admin assistance, we basically handle the things you keep putting off. If you've been saying “I need to get this done” for the past 3 months... this is your sign.</p>
-          <a href="#services" class="mt-7 inline-flex items-center gap-2 font-semibold text-coral focus-ring">See what we offer <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Who we work with -->
-    <section id="who-we-work-with" class="section-pad">
-      <div class="mx-auto max-w-6xl">
-        <div class="mx-auto mb-14 max-w-3xl text-center">
-          <p class="kicker">Who we work with</p>
-          <h2 class="section-title">Made for Businesses Like Yours</h2>
-          <p class="section-intro">If your to-do list has a to-do list, you're in the right place.</p>
-        </div>
-        <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
-          <article class="soft-shadow flex flex-col rounded-[24px] bg-[#fffdfb] p-7">
-            <span class="flex h-12 w-12 items-center justify-center rounded-full bg-coral/15 text-coral" aria-hidden="true"><svg class="icon"><use href="#i-bag"/></svg></span>
-            <h3 class="mt-5 text-xl font-bold">Small Businesses &amp; Entrepreneurs</h3>
-            <p class="mt-3 leading-7 text-ink/75">You're wearing every hat. We take a few off your head: social media, design, and the admin that keeps piling up.</p>
-            <a href="#case-ali" class="mt-auto inline-flex items-center gap-2 pt-5 text-sm font-semibold text-coral focus-ring">See Ali Healthcare Consulting <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
-          </article>
-          <article class="soft-shadow flex flex-col rounded-[24px] bg-[#fffdfb] p-7">
-            <span class="flex h-12 w-12 items-center justify-center rounded-full bg-sky/25 text-ink" aria-hidden="true"><svg class="icon"><use href="#i-home"/></svg></span>
-            <h3 class="mt-5 text-xl font-bold">Vacation Rentals</h3>
-            <p class="mt-3 leading-7 text-ink/75">Content that sells the stay before guests ever book, from social posts and local travel tips to print pieces like business cards.</p>
-            <a href="#case-casa" class="mt-auto inline-flex items-center gap-2 pt-5 text-sm font-semibold text-coral focus-ring">See Casa Sea La Vie <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
-          </article>
-          <article class="soft-shadow flex flex-col rounded-[24px] bg-[#fffdfb] p-7">
-            <span class="flex h-12 w-12 items-center justify-center rounded-full bg-sage/35 text-ink" aria-hidden="true"><svg class="icon"><use href="#i-heart"/></svg></span>
-            <h3 class="mt-5 text-xl font-bold">Non-Profits</h3>
-            <p class="mt-3 leading-7 text-ink/75">Clear, consistent storytelling that helps your community understand your mission and show up for it, online and at your events.</p>
-            <a href="#case-hoh" class="mt-auto inline-flex items-center gap-2 pt-5 text-sm font-semibold text-coral focus-ring">See Horses of Hope <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
-          </article>
-          <article class="soft-shadow flex flex-col rounded-[24px] bg-[#fffdfb] p-7">
-            <span class="flex h-12 w-12 items-center justify-center rounded-full bg-blush/45 text-ink" aria-hidden="true"><svg class="icon"><use href="#i-camera"/></svg></span>
-            <h3 class="mt-5 text-xl font-bold">Creators &amp; Personal Brands</h3>
-            <p class="mt-3 leading-7 text-ink/75">Portfolio sites, logos, and social templates for UGC creators, authors, and freelancers whose brand should look as good as their work.</p>
-            <button type="button" data-gallery="website" class="mt-auto inline-flex items-center gap-2 pt-5 text-left text-sm font-semibold text-coral focus-ring">See a creator portfolio <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Services -->
-    <section id="services" class="section-pad bg-sky/10">
-      <div class="mx-auto max-w-6xl">
-        <div class="mx-auto mb-14 max-w-2xl text-center">
-          <p class="kicker">Services</p>
-          <h2 class="section-title">What We Do</h2>
-          <p class="section-intro">Think of us as the extra pair of hands your business has been quietly begging for.</p>
-        </div>
-        <div class="grid gap-5 md:grid-cols-2">
-          <article class="service-card rounded-[24px] border border-[#eadfd9] bg-[#fffdfb] p-6 transition duration-300 hover:-translate-y-1 hover:soft-shadow">
-            <button type="button" class="w-full text-left focus-ring" aria-expanded="false" aria-controls="service-details-1">
-              <span class="flex items-start justify-between gap-5">
-                <span>
-                  <span class="mb-4 block text-2xl text-coral" aria-hidden="true">✦</span>
-                  <span class="block text-xl font-bold" role="heading" aria-level="3">Organic Social Media Marketing</span>
-                  <span class="mt-3 block leading-7 text-ink/75">Strategy, content creation, and full account management so you actually show up online.</span>
-                </span>
-                <svg class="icon chev mt-1" aria-hidden="true"><use href="#i-chevron-down"/></svg>
-              </span>
-            </button>
-            <div class="details" id="service-details-1">
-              <ul class="mt-5 list-disc space-y-2 pl-5 leading-7">
-                <li>Monthly strategy and content planning</li>
-                <li>Captions, graphics, and scheduling</li>
-                <li>Consistent presence without the panic-posting</li>
-              </ul>
-            </div>
-          </article>
-          <article class="service-card rounded-[24px] border border-[#eadfd9] bg-[#fffdfb] p-6 transition duration-300 hover:-translate-y-1 hover:soft-shadow">
-            <button type="button" class="w-full text-left focus-ring" aria-expanded="false" aria-controls="service-details-2">
-              <span class="flex items-start justify-between gap-5">
-                <span>
-                  <span class="mb-4 block text-2xl text-sky" aria-hidden="true">⌘</span>
-                  <span class="block text-xl font-bold" role="heading" aria-level="3">Website Design</span>
-                  <span class="mt-3 block leading-7 text-ink/75">Clean, functional sites built on Wix, Squarespace, or Hostinger.</span>
-                </span>
-                <svg class="icon chev mt-1" aria-hidden="true"><use href="#i-chevron-down"/></svg>
-              </span>
-            </button>
-            <div class="details" id="service-details-2">
-              <ul class="mt-5 list-disc space-y-2 pl-5 leading-7">
-                <li>Clean layouts that are easy to navigate</li>
-                <li>Built for service-based businesses</li>
-                <li>Simple, polished, and ready to share</li>
-              </ul>
-            </div>
-          </article>
-          <article class="service-card rounded-[24px] border border-[#eadfd9] bg-[#fffdfb] p-6 transition duration-300 hover:-translate-y-1 hover:soft-shadow">
-            <button type="button" class="w-full text-left focus-ring" aria-expanded="false" aria-controls="service-details-3">
-              <span class="flex items-start justify-between gap-5">
-                <span>
-                  <span class="mb-4 block text-2xl text-sage" aria-hidden="true">◎</span>
-                  <span class="block text-xl font-bold" role="heading" aria-level="3">Portfolio Design</span>
-                  <span class="mt-3 block leading-7 text-ink/75">Canva-based portfolio sites that make your work look polished and professional.</span>
-                </span>
-                <svg class="icon chev mt-1" aria-hidden="true"><use href="#i-chevron-down"/></svg>
-              </span>
-            </button>
-            <div class="details" id="service-details-3">
-              <ul class="mt-5 list-disc space-y-2 pl-5 leading-7">
-                <li>Curated structure for your best work</li>
-                <li>Designed in Canva for easy updates</li>
-                <li>Perfect for creatives and service pros</li>
-              </ul>
-            </div>
-          </article>
-          <article class="service-card rounded-[24px] border border-[#eadfd9] bg-[#fffdfb] p-6 transition duration-300 hover:-translate-y-1 hover:soft-shadow">
-            <button type="button" class="w-full text-left focus-ring" aria-expanded="false" aria-controls="service-details-4">
-              <span class="flex items-start justify-between gap-5">
-                <span>
-                  <span class="mb-4 block text-2xl text-blush" aria-hidden="true">✎</span>
-                  <span class="block text-xl font-bold" role="heading" aria-level="3">Graphic Design</span>
-                  <span class="mt-3 block leading-7 text-ink/75">Flyers, social content, ebooks, promo materials, branding assets, and more using Canva.</span>
-                </span>
-                <svg class="icon chev mt-1" aria-hidden="true"><use href="#i-chevron-down"/></svg>
-              </span>
-            </button>
-            <div class="details" id="service-details-4">
-              <ul class="mt-5 list-disc space-y-2 pl-5 leading-7">
-                <li>On-brand marketing collateral</li>
-                <li>Social templates and digital assets</li>
-                <li>Pretty and practical, always</li>
-              </ul>
-            </div>
-          </article>
-          <article class="service-card rounded-[24px] border border-[#eadfd9] bg-[#fffdfb] p-6 transition duration-300 hover:-translate-y-1 hover:soft-shadow md:col-span-2">
-            <button type="button" class="w-full text-left focus-ring" aria-expanded="false" aria-controls="service-details-5">
-              <span class="flex items-start justify-between gap-5">
-                <span>
-                  <span class="mb-4 block text-2xl text-coral" aria-hidden="true">✓</span>
-                  <span class="block text-xl font-bold" role="heading" aria-level="3">Virtual and Admin Assistance</span>
-                  <span class="mt-3 block leading-7 text-ink/75">Backend business support so the operational stuff stops falling through the cracks.</span>
-                </span>
-                <svg class="icon chev mt-1" aria-hidden="true"><use href="#i-chevron-down"/></svg>
-              </span>
-            </button>
-            <div class="details" id="service-details-5">
-              <ul class="mt-5 list-disc space-y-2 pl-5 leading-7">
-                <li>Inbox, scheduling, and backend support</li>
-                <li>Systems and admin clean-up</li>
-                <li>The little tasks that keep things moving</li>
-              </ul>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- How it works + pricing -->
-    <section id="process" class="section-pad bg-sage/20">
-      <div class="mx-auto max-w-6xl">
-        <div class="mx-auto mb-14 max-w-2xl text-center">
-          <p class="kicker">How it works</p>
-          <h2 class="section-title">Three Steps to Less Chaos</h2>
-          <p class="section-intro">No guesswork, no surprise invoices. Here's what happens after you reach out.</p>
-        </div>
-        <ol class="grid gap-5 md:grid-cols-3">
-          <li class="soft-shadow rounded-[24px] bg-[#fffdfb] p-7">
-            <span class="flex h-12 w-12 items-center justify-center rounded-full bg-coral font-display text-xl text-white" aria-hidden="true">1</span>
-            <h3 class="mt-5 text-xl font-bold">Discovery Call</h3>
-            <p class="mt-3 leading-7 text-ink/75">A relaxed chat about your business, what's working, what isn't, and what you'd love to take off your plate.</p>
-          </li>
-          <li class="soft-shadow rounded-[24px] bg-[#fffdfb] p-7">
-            <span class="flex h-12 w-12 items-center justify-center rounded-full bg-sky font-display text-xl text-ink" aria-hidden="true">2</span>
-            <h3 class="mt-5 text-xl font-bold">Proposal</h3>
-            <p class="mt-3 leading-7 text-ink/75">We send a clear plan with scope, timeline, and pricing, so you know exactly what you're getting before anything starts.</p>
-          </li>
-          <li class="soft-shadow rounded-[24px] bg-[#fffdfb] p-7">
-            <span class="flex h-12 w-12 items-center justify-center rounded-full bg-blush font-display text-xl text-ink" aria-hidden="true">3</span>
-            <h3 class="mt-5 text-xl font-bold">We Get to Work</h3>
-            <p class="mt-3 leading-7 text-ink/75">Once you say yes, we take it from there and keep you in the loop. You get your time back. We handle the to-do list.</p>
-          </li>
-        </ol>
-
-        <div class="mt-12 grid items-center gap-6 rounded-[28px] bg-ink p-7 text-cream md:grid-cols-[1fr_auto] md:p-10">
+      <div class="blob right-[-70px] top-24 h-44 w-44 bg-sage" aria-hidden="true"></div>
+      <div class="relative z-10 mx-auto max-w-4xl">
+        <div class="text-center">
           <div>
-            <p class="mb-3 text-xs font-bold uppercase tracking-[0.22em] text-blush">Pricing</p>
-            <p class="font-display text-2xl leading-snug md:text-3xl">Social media and VA packages start at <span class="text-coral">$350/month</span>.</p>
-            <p class="mt-3 leading-7 text-cream/80">Website, portfolio, and graphic design are priced per project. Reach out and we'll put together a quote that fits what you need.</p>
+            <p class="kicker mb-5">Social, design, and backend help</p>
+            <h1 class="font-display text-[44px] leading-[1.05] sm:text-6xl md:text-[68px]">Small Business Support, Minus the Chaos</h1>
           </div>
-          <a href="#contact" class="btn-primary focus-ring">Book a Discovery Call</a>
+          <div class="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row">
+            <a href="#contact" class="btn-primary focus-ring">Let's Get Started</a>
+            <a href="#portfolio" class="btn-outline focus-ring">See Our Work</a>
+          </div>
         </div>
+      </div>
+    </section>
+
+    <!-- About + who we work with -->
+    <section id="about" class="px-5 py-16 md:px-6 md:py-20 bg-sky/15">
+      <div class="mx-auto max-w-4xl text-center">
+        <p class="kicker">About us</p>
+        <h2 class="section-title">Hi, We're Kalite Media!</h2>
+        <p class="mx-auto mt-6 max-w-2xl text-lg leading-8">We're the extra pair of hands you've been wishing for. Social media, design, websites, and the admin you keep putting off, done fast and without the big price tag.</p>
       </div>
     </section>
 
@@ -333,29 +147,29 @@
         <div class="mx-auto mb-14 max-w-2xl text-center">
           <p class="kicker">Our work</p>
           <h2 class="section-title">Stuff We've Made</h2>
-          <p class="section-intro">A little peek at what we've been building for our clients. Tap a project to see more.</p>
+          <p class="section-intro">Tap a project to take a closer look.</p>
         </div>
         <div class="grid gap-5 md:grid-cols-3">
           <button type="button" data-gallery="print" class="portfolio-card group relative block overflow-hidden rounded-[24px] focus-ring">
-            <img src="images/print-design.webp" alt="Casa Sea La Vie business cards in pink and teal" width="898" height="670" loading="lazy" decoding="async" class="h-72 w-full object-cover">
+            <img loading="lazy" src="images/print-design.webp" alt="Casa Sea La Vie business cards in pink and teal" width="898" height="670" decoding="async" class="h-72 w-full object-cover">
             <span class="portfolio-label absolute inset-x-0 bottom-0 block px-5 pb-5 pt-16 text-left">
-              <span class="block text-xs font-bold uppercase tracking-[0.18em] text-blush">Client work</span>
+              <span class="block text-xs font-label font-bold uppercase tracking-[0.18em] text-blush">Client work</span>
               <span class="mt-1 block text-lg font-semibold text-cream">Print &amp; Graphic Design</span>
               <span class="mt-2 block h-0.5 w-10 bg-coral transition-all duration-300 group-hover:w-16"></span>
             </span>
           </button>
           <button type="button" data-gallery="website" class="portfolio-card group relative block overflow-hidden rounded-[24px] focus-ring">
-            <img src="images/web-design.webp" alt="Laptop on a white desk displaying a portfolio website" width="1400" height="858" loading="lazy" decoding="async" class="h-72 w-full object-cover" style="object-position:center 30%">
+            <img loading="lazy" src="images/web-design.webp" alt="Laptop on a white desk displaying a portfolio website" width="1400" height="858" decoding="async" class="h-72 w-full object-cover" style="object-position:center 30%">
             <span class="portfolio-label absolute inset-x-0 bottom-0 block px-5 pb-5 pt-16 text-left">
-              <span class="block text-xs font-bold uppercase tracking-[0.18em] text-blush">Client work</span>
+              <span class="block text-xs font-label font-bold uppercase tracking-[0.18em] text-blush">Client work</span>
               <span class="mt-1 block text-lg font-semibold text-cream">Website Design</span>
               <span class="mt-2 block h-0.5 w-10 bg-coral transition-all duration-300 group-hover:w-16"></span>
             </span>
           </button>
           <button type="button" data-gallery="branding" class="portfolio-card group relative block overflow-hidden rounded-[24px] focus-ring">
-            <img src="images/branding.webp" alt="Laptop showing a brand mood board" width="898" height="670" loading="lazy" decoding="async" class="h-72 w-full object-cover">
+            <img loading="lazy" src="images/branding.webp" alt="Laptop showing a brand mood board" width="898" height="670" decoding="async" class="h-72 w-full object-cover">
             <span class="portfolio-label absolute inset-x-0 bottom-0 block px-5 pb-5 pt-16 text-left">
-              <span class="block text-xs font-bold uppercase tracking-[0.18em] text-blush">Client work</span>
+              <span class="block text-xs font-label font-bold uppercase tracking-[0.18em] text-blush">Client work</span>
               <span class="mt-1 block text-lg font-semibold text-cream">Branding</span>
               <span class="mt-2 block h-0.5 w-10 bg-coral transition-all duration-300 group-hover:w-16"></span>
             </span>
@@ -371,13 +185,13 @@
           <!-- Ali Healthcare Consulting (featured) -->
           <article id="case-ali" class="soft-shadow mb-6 grid overflow-hidden rounded-[24px] bg-[#fffdfb] lg:grid-cols-[2fr_3fr]">
             <div class="flex items-center justify-center bg-sage/30 p-6 md:p-8">
-              <img src="images/ali-healthcare-feed.webp" alt="Grid of Instagram posts designed for Ali Healthcare Consulting, covering vendor risk, HIPAA privacy rule changes, and AI governance in teal and cream" width="1004" height="1246" loading="lazy" decoding="async" class="max-h-[420px] w-auto rounded-xl shadow-lg lg:max-h-[620px]">
+              <img loading="lazy" src="images/ali-healthcare-feed.webp" alt="Grid of Instagram posts designed for Ali Healthcare Consulting, covering vendor risk, HIPAA privacy rule changes, and AI governance in teal and cream" width="1004" height="1246" decoding="async" class="max-h-[420px] w-auto rounded-xl shadow-lg lg:max-h-[620px]">
             </div>
             <div class="flex flex-col p-7 md:p-9">
-              <p class="text-xs font-bold uppercase tracking-[0.18em] text-coral">Healthcare consulting · Social media + SEO</p>
+              <p class="text-xs font-label font-bold uppercase tracking-[0.18em] text-coral">Healthcare consulting · Social media + SEO</p>
               <h4 class="mt-2 font-display text-2xl md:text-3xl">Ali Healthcare Consulting</h4>
               <p class="mt-1 text-sm font-semibold text-ink/60">LinkedIn, Facebook, Instagram &amp; blog · Feb to Dec 2026</p>
-              <p class="mt-4 leading-7 text-ink/75">A compliance and cybersecurity consultancy that was close to invisible online. We built their presence from the ground up: LinkedIn first, then Facebook and a brand new Instagram, posting 3 to 4 times a week, plus a search-friendly blog post every month.</p>
+              <p class="mt-4 leading-7 text-ink/75">A compliance and cybersecurity consultancy that was close to invisible online. We built their presence from scratch on LinkedIn, Facebook, and Instagram, plus a monthly blog for Google.</p>
 
               <dl class="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-3">
                 <div class="rounded-2xl bg-coral/10 p-4">
@@ -397,8 +211,6 @@
                 </div>
               </dl>
 
-              <p class="mt-3 text-xs leading-5 text-ink/60">Social: monthly platform reports, February to November 2026, peak months. Search: Google Search Console from May 2026, average position in September and October.</p>
-
               <ul class="mt-5 flex flex-wrap gap-2 text-sm font-semibold" aria-label="Services">
                 <li class="rounded-full bg-sky/25 px-3 py-1">Social Media</li>
                 <li class="rounded-full bg-blush/40 px-3 py-1">Content Creation</li>
@@ -411,14 +223,14 @@
           <div class="grid gap-6 lg:grid-cols-2">
             <!-- Casa Sea La Vie -->
             <article id="case-casa" class="soft-shadow flex flex-col overflow-hidden rounded-[24px] bg-[#fffdfb]">
-              <img src="images/casa-sea-la-vie.webp" alt="Casa Sea La Vie vacation rental with a pool and garden terrace" width="811" height="540" loading="lazy" decoding="async" class="h-56 w-full object-cover">
+              <img loading="lazy" src="images/casa-sea-la-vie.webp" alt="Casa Sea La Vie vacation rental with a pool and garden terrace" width="811" height="540" decoding="async" class="h-56 w-full object-cover">
               <div class="flex flex-1 flex-col p-7">
-                <p class="text-xs font-bold uppercase tracking-[0.18em] text-coral">Vacation rental · Isabela, PR</p>
+                <p class="text-xs font-label font-bold uppercase tracking-[0.18em] text-coral">Vacation rental · Isabela, PR</p>
                 <h4 class="mt-2 font-display text-2xl">Casa Sea La Vie</h4>
                 <p class="mt-1 text-sm font-semibold text-ink/60">Facebook management · 8 months · about 12 posts a month</p>
-                <p class="mt-4 leading-7 text-ink/75">The guest experience was excellent, but the Facebook page wasn't keeping up. We took over planning, custom graphics, and scheduling, with bilingual captions and a booking link in every post. Rental promos, local travel tips, guest testimonials, and a free travel guide gave followers a reason to message instead of scroll past.</p>
+                <p class="mt-4 leading-7 text-ink/75">Amazing stays, quiet Facebook page. We took over planning, graphics, and bilingual captions with a booking link in every post, and gave followers a reason to message instead of scroll past.</p>
 
-                <p class="mt-6 text-xs font-bold uppercase tracking-[0.18em] text-ink/60">On Facebook</p>
+                <p class="mt-6 text-xs font-label font-bold uppercase tracking-[0.18em] text-ink/60">On Facebook</p>
                 <dl class="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-3">
                   <div class="rounded-2xl bg-coral/10 p-4">
                     <dt class="sr-only">Message inquiries</dt>
@@ -437,7 +249,7 @@
                   </div>
                 </dl>
 
-                <p class="mt-5 text-xs font-bold uppercase tracking-[0.18em] text-ink/60">On Airbnb, after we started</p>
+                <p class="mt-5 text-xs font-label font-bold uppercase tracking-[0.18em] text-ink/60">On Airbnb, after we started</p>
                 <dl class="mt-3 grid grid-cols-2 gap-3">
                   <div class="rounded-2xl bg-sky/20 p-4">
                     <dt class="sr-only">Airbnb first-page search placement</dt>
@@ -450,7 +262,6 @@
                     <dd class="mt-1 text-sm leading-5 text-ink/80">of Airbnb rentals in Isabela, PR</dd>
                   </div>
                 </dl>
-                <p class="mt-3 text-xs leading-5 text-ink/60">April to November 2025. Facebook results from Page Insights, compared with the period before management. Airbnb milestones reached during our management period.</p>
 
                 <ul class="mt-5 flex flex-wrap gap-2 text-sm font-semibold" aria-label="Services">
                   <li class="rounded-full bg-sky/25 px-3 py-1">Social Media</li>
@@ -463,12 +274,12 @@
 
             <!-- Horses of Hope -->
             <article id="case-hoh" class="soft-shadow flex flex-col overflow-hidden rounded-[24px] bg-[#fffdfb]">
-              <img src="images/horses-of-hope.webp" alt="Horses grazing in a green pasture at Horses of Hope" width="1200" height="900" loading="lazy" decoding="async" class="h-56 w-full object-cover">
+              <img loading="lazy" src="images/horses-of-hope.webp" alt="Horses grazing in a green pasture at Horses of Hope" width="1200" height="900" decoding="async" class="h-56 w-full object-cover">
               <div class="flex flex-1 flex-col p-7">
-                <p class="text-xs font-bold uppercase tracking-[0.18em] text-coral">Non-profit · Equine-assisted therapy</p>
+                <p class="text-xs font-label font-bold uppercase tracking-[0.18em] text-coral">Non-profit · Equine-assisted therapy</p>
                 <h4 class="mt-2 font-display text-2xl">Horses of Hope / Caballos de Esperanza</h4>
                 <p class="mt-1 text-sm font-semibold text-ink/60">Facebook, Instagram &amp; email · 1 year</p>
-                <p class="mt-4 leading-7 text-ink/75">Inconsistent posting, no clear strategy, and off-brand visuals meant their online presence wasn't doing justice to their mission. We built a content plan focused on educating the community about equine-assisted therapy, promoting programs and events, and sharing the behind-the-scenes moments that make people want to help.</p>
+                <p class="mt-4 leading-7 text-ink/75">A mission worth sharing, but posting was patchy and off-brand. We built a content plan around education, programs, and events, plus the behind-the-scenes moments that make people want to help.</p>
 
                 <dl class="mt-6 grid grid-cols-2 gap-3">
                   <div class="rounded-2xl bg-sage/25 p-4">
@@ -483,7 +294,7 @@
                   </div>
                 </dl>
 
-                <p class="mt-6 text-xs font-bold uppercase tracking-[0.18em] text-ink/60">What changed</p>
+                <p class="mt-6 text-xs font-label font-bold uppercase tracking-[0.18em] text-ink/60">What changed</p>
                 <ul class="mt-3 space-y-2 leading-7 text-ink/80">
                   <li class="flex gap-3"><span class="text-coral" aria-hidden="true">✦</span>More program inquiries</li>
                   <li class="flex gap-3"><span class="text-coral" aria-hidden="true">✦</span>Growth in donations and community support</li>
@@ -505,7 +316,7 @@
     </section>
 
     <!-- Testimonials -->
-    <section id="testimonials" class="section-pad bg-ink">
+    <section id="testimonials" class="px-5 py-16 md:px-6 md:py-20 bg-ink">
       <div class="mx-auto max-w-5xl text-center">
         <p class="kicker text-blush">Kind words</p>
         <h2 class="section-title text-cream">What Our Clients Say</h2>
@@ -516,7 +327,7 @@
             <div class="font-display text-7xl leading-none text-coral" aria-hidden="true">“</div>
             <blockquote class="mx-auto max-w-3xl text-lg italic leading-9 text-cream md:text-xl">We've been working with Kalite Media for almost two years, and they've truly become a vital part of our social media presence. Their work is flawless, and our engagement has soared. Highly recommend!</blockquote>
             <figcaption class="mt-7">
-              <span class="block text-sm font-bold uppercase tracking-[0.18em] text-blush">Chrissy Laughlin</span>
+              <span class="block text-sm font-label font-bold uppercase tracking-[0.18em] text-blush">Chrissy Laughlin</span>
               <span class="mt-2 block text-cream/75">Founder, Remedy Bloom &amp; Owner, Casa Sea La Vie</span>
             </figcaption>
           </figure>
@@ -524,7 +335,7 @@
             <div class="font-display text-7xl leading-none text-coral" aria-hidden="true">“</div>
             <blockquote class="mx-auto max-w-3xl text-lg italic leading-9 text-cream md:text-xl">Kalite Media is an absolute joy to work with! Professional, polite, and with a passionate dedication to the project. Would highly recommend to anyone looking for a positive design work experience!</blockquote>
             <figcaption class="mt-7">
-              <span class="block text-sm font-bold uppercase tracking-[0.18em] text-blush">Stella Peg Carruthers</span>
+              <span class="block text-sm font-label font-bold uppercase tracking-[0.18em] text-blush">Stella Peg Carruthers</span>
               <span class="mt-2 block text-cream/75">Author</span>
             </figcaption>
           </figure>
@@ -532,7 +343,7 @@
             <div class="font-display text-7xl leading-none text-coral" aria-hidden="true">“</div>
             <blockquote class="mx-auto max-w-3xl text-lg italic leading-9 text-cream md:text-xl">Kalite Media - what a gem! We worked together on three projects, all of which she excelled in. She produced a beautiful logo, a whole selection of Instagram templates that I can't wait to put to good use, and a digital download redesign that was long overdue. Kalite Media was happy to make any changes I requested and did so, FAST. I will absolutely be looking to work with Kalite Media in the future and recommend you should too!</blockquote>
             <figcaption class="mt-7">
-              <span class="block text-sm font-bold uppercase tracking-[0.18em] text-blush">Jade Sumner</span>
+              <span class="block text-sm font-label font-bold uppercase tracking-[0.18em] text-blush">Jade Sumner</span>
               <span class="mt-2 block text-cream/75">Copywriter</span>
             </figcaption>
           </figure>
@@ -540,7 +351,7 @@
             <div class="font-display text-7xl leading-none text-coral" aria-hidden="true">“</div>
             <blockquote class="mx-auto max-w-3xl text-lg italic leading-9 text-cream md:text-xl">We've been partners with Kalite Media for close to a year now. They've done some product photography and videography for our social media accounts. Every time they delivered on their promise - the content was unique, artistic and fun. The owner is very responsive and a total delight to work with!</blockquote>
             <figcaption class="mt-7">
-              <span class="block text-sm font-bold uppercase tracking-[0.18em] text-blush">Pawsomely Healthy Dogs</span>
+              <span class="block text-sm font-label font-bold uppercase tracking-[0.18em] text-blush">Pawsomely Healthy Dogs</span>
               <span class="mt-2 block text-cream/75">Creative &amp; Content Partner</span>
             </figcaption>
           </figure>
@@ -548,7 +359,7 @@
             <div class="font-display text-7xl leading-none text-coral" aria-hidden="true">“</div>
             <blockquote class="mx-auto max-w-3xl text-lg italic leading-9 text-cream md:text-xl">Professional and knowledgeable. I'd recommend them to anyone looking for marketing support.</blockquote>
             <figcaption class="mt-7">
-              <span class="block text-sm font-bold uppercase tracking-[0.18em] text-blush">Asra Ali</span>
+              <span class="block text-sm font-label font-bold uppercase tracking-[0.18em] text-blush">Asra Ali</span>
               <span class="mt-2 block text-cream/75">Founder, Ali Healthcare Consulting</span>
             </figcaption>
           </figure>
@@ -563,27 +374,37 @@
       </div>
     </section>
 
-    <!-- Free tools -->
-    <section id="free-tools" class="section-pad bg-sage/20">
+    <!-- What we do -->
+    <section id="services" class="section-pad">
       <div class="mx-auto max-w-6xl">
-        <div class="mx-auto mb-14 max-w-3xl text-center">
-          <p class="kicker">Free tools</p>
-          <h2 class="section-title">Try Before You Hire</h2>
-          <p class="section-intro">Two free tools to help you figure out what your social media needs. No email, no catch.</p>
+        <div class="mx-auto mb-14 max-w-2xl text-center">
+          <p class="kicker">Services</p>
+          <h2 class="section-title">What We Do</h2>
         </div>
-        <div class="grid gap-5 md:grid-cols-2">
-          <a href="/vibe-check/" class="soft-shadow flex flex-col rounded-[24px] bg-[#fffdfb] p-7 focus-ring">
-            <span class="flex h-12 w-12 items-center justify-center rounded-full bg-coral/15 text-coral" aria-hidden="true"><svg class="icon"><use href="#i-heart"/></svg></span>
-            <h3 class="mt-5 text-xl font-bold">The Vibe Check</h3>
-            <p class="mt-3 leading-7 text-ink/75">Ghost town, sales pitch or rising star? Answer 7 quick questions and get 3 fixes for your page.</p>
-            <span class="mt-auto inline-flex items-center gap-2 pt-5 text-sm font-semibold text-coral">Take the 2-minute quiz <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-arrow-right"/></svg></span>
-          </a>
-          <a href="/batch-plan/" class="soft-shadow flex flex-col rounded-[24px] bg-[#fffdfb] p-7 focus-ring">
-            <span class="flex h-12 w-12 items-center justify-center rounded-full bg-sky/25 text-ink" aria-hidden="true"><svg class="icon"><use href="#i-camera"/></svg></span>
-            <h3 class="mt-5 text-xl font-bold">The Batch Plan</h3>
-            <p class="mt-3 leading-7 text-ink/75">Pick your business type and how often you want to post. Get a month of post ideas plus a batch day plan.</p>
-            <span class="mt-auto inline-flex items-center gap-2 pt-5 text-sm font-semibold text-coral">Build my month <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-arrow-right"/></svg></span>
-          </a>
+        <ul class="grid grid-cols-2 gap-x-6 gap-y-12 lg:grid-cols-4">
+          <li class="flex flex-col items-center text-center">
+            <span class="flex h-16 w-16 items-center justify-center rounded-full bg-sky/30 text-ink md:h-20 md:w-20" aria-hidden="true"><svg class="icon h-7 w-7 md:h-8 md:w-8"><use href="#i-phone"/></svg></span>
+            <h3 class="mt-5 text-lg font-bold md:text-xl">Social Media Management</h3>
+            <p class="mt-2 max-w-[16rem] leading-7 text-ink/75">Planning, graphics, captions, and posting, so you show up every week.</p>
+          </li>
+          <li class="flex flex-col items-center text-center">
+            <span class="flex h-16 w-16 items-center justify-center rounded-full bg-sage/40 text-ink md:h-20 md:w-20" aria-hidden="true"><svg class="icon h-7 w-7 md:h-8 md:w-8"><use href="#i-monitor"/></svg></span>
+            <h3 class="mt-5 text-lg font-bold md:text-xl">Website Design</h3>
+            <p class="mt-2 max-w-[16rem] leading-7 text-ink/75">Clean, good-looking sites that make a great first impression on every screen.</p>
+          </li>
+          <li class="flex flex-col items-center text-center">
+            <span class="flex h-16 w-16 items-center justify-center rounded-full bg-blush/50 text-ink md:h-20 md:w-20" aria-hidden="true"><svg class="icon h-7 w-7 md:h-8 md:w-8"><use href="#i-pen"/></svg></span>
+            <h3 class="mt-5 text-lg font-bold md:text-xl">Graphic Design</h3>
+            <p class="mt-2 max-w-[16rem] leading-7 text-ink/75">Flyers, social graphics, ebooks, and promo materials that match your brand.</p>
+          </li>
+          <li class="flex flex-col items-center text-center">
+            <span class="flex h-16 w-16 items-center justify-center rounded-full bg-coral/15 text-ink md:h-20 md:w-20" aria-hidden="true"><svg class="icon h-7 w-7 md:h-8 md:w-8"><use href="#i-inbox"/></svg></span>
+            <h3 class="mt-5 text-lg font-bold md:text-xl">Virtual Assistance</h3>
+            <p class="mt-2 max-w-[16rem] leading-7 text-ink/75">Inbox, scheduling, data entry, and the backend admin that keeps piling up.</p>
+          </li>
+        </ul>
+        <div class="mt-14 text-center">
+          <a href="#contact" class="btn-primary focus-ring">Tell Us What You Need</a>
         </div>
       </div>
     </section>
@@ -594,7 +415,7 @@
         <div class="mb-12 text-center">
           <p class="kicker">Let's chat</p>
           <h2 class="section-title">Ready When You Are</h2>
-          <p class="section-intro">Ready to stop putting it off? Fill out the form below and we'll be in touch to set up your discovery call.</p>
+          <p class="section-intro">Tell us what's on your plate and we'll take it from there.</p>
         </div>
 
         <!--
@@ -634,11 +455,9 @@
             <select id="help" name="service" required class="form-field">
               <option value="">Select one</option>
               <option>Social Media Management</option>
-              <option>Virtual / Admin Support</option>
               <option>Website Design</option>
-              <option>Portfolio Design</option>
               <option>Graphic Design</option>
-              <option>Branding</option>
+              <option>Virtual Assistance</option>
               <option>Not Sure Yet</option>
             </select>
           </div>
@@ -652,12 +471,37 @@
         <p class="mt-7 text-center">Prefer email? <a href="mailto:kalitemediagroup@gmail.com" class="font-semibold text-coral focus-ring">Reach us at kalitemediagroup@gmail.com</a></p>
       </div>
     </section>
+
+    <!-- Free tools -->
+    <section id="free-tools" class="section-pad bg-sage/20">
+      <div class="mx-auto max-w-6xl">
+        <div class="mx-auto mb-14 max-w-3xl text-center">
+          <p class="kicker">Free tools</p>
+          <h2 class="section-title">Try Before You Hire</h2>
+          <p class="section-intro">Two free tools to help you figure out what your social media needs. No email, no catch.</p>
+        </div>
+        <div class="grid gap-5 md:grid-cols-2">
+          <a href="/vibe-check/" class="soft-shadow flex flex-col rounded-[24px] bg-[#fffdfb] p-7 focus-ring">
+            <span class="flex h-12 w-12 items-center justify-center rounded-full bg-coral/15 text-coral" aria-hidden="true"><svg class="icon"><use href="#i-heart"/></svg></span>
+            <h3 class="mt-5 text-xl font-bold">The Vibe Check</h3>
+            <p class="mt-3 leading-7 text-ink/75">Ghost town, sales pitch or rising star? Answer 7 quick questions and get 3 fixes for your page.</p>
+            <span class="mt-auto inline-flex items-center gap-2 pt-5 text-sm font-semibold text-coral">Take the 2-minute quiz <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-arrow-right"/></svg></span>
+          </a>
+          <a href="/batch-plan/" class="soft-shadow flex flex-col rounded-[24px] bg-[#fffdfb] p-7 focus-ring">
+            <span class="flex h-12 w-12 items-center justify-center rounded-full bg-sky/25 text-ink" aria-hidden="true"><svg class="icon"><use href="#i-camera"/></svg></span>
+            <h3 class="mt-5 text-xl font-bold">The Batch Plan</h3>
+            <p class="mt-3 leading-7 text-ink/75">Pick your business type and how often you want to post. Get a month of post ideas plus a batch day plan.</p>
+            <span class="mt-auto inline-flex items-center gap-2 pt-5 text-sm font-semibold text-coral">Build my month <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-arrow-right"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="bg-ink px-5 py-12 md:px-8">
     <div class="mx-auto max-w-6xl text-center text-cream">
       <a href="#top" class="inline-block rounded-full focus-ring">
-        <img src="images/logo-icon-white.webp" alt="Back to top" width="56" height="56" loading="lazy" class="h-14 w-14">
+        <img loading="lazy" src="images/logo-icon-white.webp" alt="Back to top" width="56" height="56" class="h-14 w-14">
       </a>
       <p class="mt-2 font-display text-2xl">Kalite Media</p>
       <p class="mt-3">Helping your business show up like it means it.</p>
@@ -705,5 +549,6 @@
   </div>
 
   <script src="js/main.js" defer></script>
+
 </body>
 </html>
