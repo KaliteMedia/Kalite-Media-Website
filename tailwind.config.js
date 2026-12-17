@@ -12,8 +12,9 @@ module.exports = {
         ink: '#2f3e46',
       },
       fontFamily: {
-        sans: ['"Josefin Sans"', 'sans-serif'],
-        display: ['"Yeseva One"', 'serif'],
+        sans: ['"DM Sans"', 'sans-serif'],
+        display: ['"DM Serif Display"', 'serif'],
+        label: ['"Josefin Sans"', 'sans-serif'],
       },
     },
   },
