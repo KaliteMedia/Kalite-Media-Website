@@ -420,17 +420,15 @@
 
         <!--
           CONTACT FORM SETUP
-          Right now (no action set), submitting opens the visitor's email app with their message
-          filled in and addressed to you, so nothing is lost.
-          To receive submissions straight to your inbox instead, sign up for a form service and
-          paste its endpoint into action="" below. Examples:
-            Formspree:  action="https://formspree.io/f/YOUR_FORM_ID"
-            Web3Forms:  action="https://api.web3forms.com/submit" and add inside the form:
-                        <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY">
-          No other code changes are needed.
+          Submissions go through Web3Forms to the inbox tied to the access key below.
+          The key is meant to be public. To change where messages go, create a new key at
+          web3forms.com and replace the value. If action="" is ever emptied, the form falls
+          back to opening the visitor's email app.
         -->
-        <form id="contactForm" action="" method="POST" class="soft-shadow rounded-[28px] bg-white p-6 md:p-8" novalidate>
-          <input type="hidden" name="_subject" value="New inquiry from the Kalite Media website">
+        <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="soft-shadow rounded-[28px] bg-white p-6 md:p-8" novalidate>
+          <input type="hidden" name="access_key" value="261fead9-c8c7-4a51-bbe2-1b7be33cc886">
+          <input type="hidden" name="subject" value="New inquiry from the Kalite Media website">
+          <input type="hidden" name="from_name" value="Kalite Media website">
           <!-- Spam trap: real people never see or fill this field -->
           <div class="hidden" aria-hidden="true">
             <label for="website">Leave this field empty</label>
