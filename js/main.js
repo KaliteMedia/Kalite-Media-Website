@@ -219,7 +219,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (params.get('msg')) {
     form.querySelector('#project').value = params.get('msg');
     form.querySelector('#help').value = 'Social Media Management';
-    const subj = form.querySelector('input[name="_subject"]');
+    const subj = form.querySelector('input[name="subject"]');
     if (subj && params.get('from')) subj.value += ' (via ' + params.get('from') + ')';
   }
 
